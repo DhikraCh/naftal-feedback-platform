@@ -1,0 +1,24 @@
+[
+  {"comment": "prix ghali bzaf mais service mli7", "sentiment": "mixed", "model_sentiment": "pos", "confidence": 0.612,
+   "segments": [
+     {"aspect": "price", "text": "prix ghali bzaf", "sentiment": "neg", "confidence": 0.548},
+     {"aspect": "service", "text": "service mli7", "sentiment": "pos", "confidence": 0.665}],
+   "products": [], "needs_review": true, "review_reasons": ["low_confidence"]},
+
+  {"comment": "La bouteille B13 n'est pas disponible depuis une semaine", "sentiment": "neg", "model_sentiment": "neg", "confidence": 0.93,
+   "segments": [{"aspect": "availability", "text": "La bouteille B13 n'est pas disponible", "sentiment": "neg", "confidence": 0.91}],
+   "products": ["B13"], "needs_review": false, "review_reasons": [], "external_id": "fb-1001", "commented_at": "2026-12-01T09:30:00Z"},
+
+  {"comment": "station propre et personnel aimable", "model_sentiment": "positive", "confidence": 0.88,
+   "segments": [
+     {"aspect": "cleanliness", "text": "station propre", "sentiment": "positive", "confidence": 0.9},
+     {"aspect": "service", "text": "personnel aimable", "sentiment": "positive", "confidence": 0.86}],
+   "products": [], "needs_review": false, "review_reasons": []},
+
+  {"comment": "prix ghali bzaf mais service mli7", "model_sentiment": "pos", "confidence": 0.612,
+   "segments": [], "products": [], "needs_review": true, "review_reasons": ["low_confidence"]},
+
+  {"comment": "ok", "model_sentiment": "mixed", "confidence": 0.5, "segments": []},
+
+  {"comment": "", "model_sentiment": "neg", "confidence": 0.7, "segments": []}
+]

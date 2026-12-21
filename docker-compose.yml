@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: absa_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: absa
+      POSTGRES_PASSWORD: absa_password
+      POSTGRES_DB: absa
+    ports:
+      - "5432:5432"
+    volumes:
+      - absa_pgdata:/var/lib/postgresql/data
+
+volumes:
+  absa_pgdata:

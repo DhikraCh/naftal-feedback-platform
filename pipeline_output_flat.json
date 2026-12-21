@@ -1,0 +1,4077 @@
+[
+  {
+    "comment": "الحساب سهل الذي يشتري البترول والغاز هو اليحسب تحويلات الإجتماعية لصرف شهرية بدون إنتاج انت عندبالك البرلمان الامي هو اليدرس",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.568,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "حرر امك من الخلجيين و اختك من الاسبان باءبخص الدرهمات يبيعون شرفهم للاسبان في حقول الفراولة الاسبانية في مليلية و جزر ليلي و الجعفرية و 26 جزيرة اخرى إسبانية مملكة سيدا بدون سيادة ملك شاذ جنسي زوجة الاخوة زعيترة زريبة مراكشية الجنيرال اليوطي نساء مقابل طاكوس مغربية للجنس بصل ب 16درهم و المازوت 15درهم و بوطة غار 70 درهم لا غاز لا اجواء لا كهرباء المغرب في طريق الزوال قضية وقت فقط اسرائيل اخذت كل شيء مملكة عبيد افريقيا بوس يد الانحناء لغير الله و لشاذ جنسي مملكة ديون 160 مليار دولار مملكة عبيد افريقيا. .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هذا لغز ياسي النوي. من جهة قلت اعطيت الاوامر لنفطال فقط لاستراد العجلات ومن جهة تقول هذه العجلات ليست. ملك. لنفطال. ملك من ادا. ياسي النوي. الله ايداوي الاحوال. دائما نقول ان مشاكل هذه البلاد. هي الادارة المعوجة المسوسة. المريظة. البيروقراطية.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "القذارة من شيمكم من عبد القادر إلى بو خروبة إلى طبيبين، الرشوة يشدوها و يطلعوها كابرانتكم و أبناءهم و خير دليل وينها أموال الغاز و البترول الزازايري بحح، ينطبق عليكم المثل المغربي الشهير : فلوس اللبن داهم زعطوط، قالك الشاف راه يستناك في المكتب، و قالك ما تنسي تخلي سروالك في الباب، ياك محسنى الطبيبين ليوم ليلتك 😁🤣",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الوضع الجيوساسي الحالي اعطانا فرصة لا تعوض لتصبح شركة الخطوط الجوية عملاق ليس في افريقيا فقط بل في البحر المتوسط اليوم افريقيا اصبحت اكثر إرتباط بالصين و حتى روسيا يكن لمطار الحزاىر ان يكون همزة وصل بين افريقيا و اسيا خاصة مع ازمة الكيروزان لا يمكن لشركات الطيران الأفريقية منافستنا لاننا نملك و ننتج الوقود و بالتالي اسعارنا ستكون أقل بكثير من المنافسين الذين يستوردونه باثمان باهضة. 10 طاىرات نيو 330 غبر كافية للوصول إلى هذا الطموح يجب إضافة 8 طاىرات اخر من نفس النوع و شراء 4 على طاىرات من نوع 350 كبيرة من اجل رحلات الى مدن صينية و روسيا و حتى امريكا مستقبلا لما لا اما طاىرات بوينغ ماكس 8 و 9 تستعمل مع الدول الأفريقية لجلبهم الى الحزاىر ثم من الحزاىر يركبون في الطاىرات الكبيرة نحو العالم هذه هي الخدمة صحيحة",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.656,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الوضع الجيوساسي الحالي اعطانا فرصة لا تعوض لتصبح شركة الخطوط الجوية عملاق ليس في افريقيا فقط بل في البحر المتوسط اليوم افريقيا اصبحت اكثر إرتباط بالصين و حتى روسيا يكن لمطار الحزاىر ان يكون همزة وصل بين افريقيا و اسيا خاصة مع ازمة الكيروزان لا يمكن لشركات الطيران الأفريقية منافستنا لاننا نملك و ننتج الوقود و بالتالي اسعارنا ستكون أقل بكثير من المنافسين الذين يستوردونه باثمان باهضة",
+        "sentiment": "pos",
+        "confidence": 0.479
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "بعد خراب مالطا لن تكفي نفطال كموزع وحيد في البلد ايها الفاشلين",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.996,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "دولة بترول والغاز واحلين في عجلات السيارات والله بلاد مبنية على ريح",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هذا ماشي بترول باش مكانش لي يتحكم في لما",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.866,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "البنت صغيرة و مراهقة نتوقع منها تصرف مثل هذا و هذا ليس دفاعا عنها او ادانة للاستاذ ، ابدا . المشكل في المنظومة التربوية الفاشلة حاطة البنزين جنب النار . انا نعرف بزاف بنات عشقو في اساتذتهم . المفروض الرجوع للنظام القديم ، و هو عدم الاختلاط",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.953,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "تشهد الجزائر منذ فترة، وتحديدا في سنوات 2024 و2025 وصولا إلى 2026، مشاهد متكررة لطوابير طويلة أمام المحلات التجارية ونقاط البيع، وهو ما يصفه مراقبون بأنه «اقتصاد ندرة» رغم وفرة الموارد النفطية والغازية. إليك تفاصيل أزمة الطوابير (العدس، الحليب، الملح، الزيت، السميد، وعجلات السيارات) بناء على المشاهد والتقارير الميدانية: 1. طوابير المواد الغذائية الأساسية (الحليب، السميد، العدس، الزيت، البطاطس، عجلات السيارات...) المشهد اليومي: يصطف المواطنون الجزائريون، لاسيما في الأحياء الشعبية والولايات الداخلية، منذ الساعات الأولى للصباح للحصول على كيس حليب مدعم أو كيس سميد، حيث تتصدر هذه المواد المشهد اليومي. توقيت الطوابير: أشارت تقارير في أواخر 2024 وبداية 2025 إلى مواعيد شبه ثابتة للطوابير (طابور الحليب صباحا، العدس صباحا، والسميد ). الأسباب: أزمة هيكلية: اعتماد كبير على الاستيراد، ونقص الإنتاج المحلي للمواد الأساسية. نقص المواد الأولية: قيود على استيراد بودرة الحليب (منذ 2021) ساهمت في زيادة حدة أزمة الحليب. [1, 2, 3, 4] 2. طوابير عجلات السيارات والوقود (2025-2026) عجلات السيارات (إطارات العجلات): تحولت عملية شراء عجلات السيارات إلى إجراء إداري معقد (بيروقراطي) يتطلب تقديم وثائق (البطاقة الرمادية، رخصة السياقة) للمراكز الرسمية. عجز السوق: سجلت تقارير لجوء المواطنين للسوق السوداء أو محاولات سرقة العجلات من سيارات أخرى نتيجة ندرة النوعيات الجيدة منها. طوابير الوقود (البنزين والمازوت): شهدت عدة ولايات (خاصة الحدودية مثل الوادي) طوابير طويلة أمام محطات الوقود في 2026، وذلك بسبب إضرابات ناقلي المحروقات والضغط الناجم عن فرق الأسعار مع دول الجوار. 3. الجذور الهيكلية للأزمة انهيار القدرة الشرائية: تعاني الأسر الجزائرية من ارتفاع جنوني في الأسعار وتراجع قيمة الدينار (حيث تجاوز اليورو 300 دينار في السوق الموازية في بداية 2026). أزمة السيارات المستوردة: تعود أزمة السيارات إلى توقف مصانع التجميع محليا بعد قضايا فساد في 2019، مما خلق ندرة شديدة في السيارات الجديدة والمستعملة. مفارقة الدولة الغنية: يتساءل المواطنون عن أسباب هذه الأزمات في \"بلاد الغاز والبترول\"، وسط حالة من الغضب الاجتماعي من استمرار هذه الظواهر. في الختام، تشير التقارير إلى أن هذه الطوابير ليست مجرد ندرة عابرة، بل هي انعكاس لتحديات اقتصادية عميقة وإصلاحات هيكلية لم تظهر نتائجها الميدانية بعد في تحسين توزيع المواد الأساسية والسيارات. قادة بن عمار و زكي نعيلات بدل ما ينشغلون بإعداد و مناقشة برامج حول الأسباب و الحلول لمشكلة هذه الطوابير حول المواد الأساسية تجدهم منشغلين من رؤوسهم إلى أخمص أقدامهم بالمخزن و لقجع و الإستفتاء و الإستقلاب .",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.886,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "نقص المواد الأولية: قيود على استيراد بودرة الحليب (منذ 2021) ساهمت في زيادة حدة أزمة الحليب",
+        "sentiment": "neu",
+        "confidence": 0.94
+      }
+    ],
+    "products": [
+      "Light-duty tires",
+      "Lubricants & fluids",
+      "Diesel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "كي تدي شهادة مازوت ديرها",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لا.بترول لكم.و.لا غاز لكم.مهلكة.الملخ الشيشي.هه.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.963,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سبحان الله سعر البترول في تزايد يقابله ضعف في القدرة الشرائية !! الله يهديكم",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.82,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "سبحان الله سعر البترول في تزايد يقابله ضعف في القدرة الشرائية",
+        "sentiment": "neg",
+        "confidence": 0.563
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "Chri pétrole bladi bach i3ichou li yhekmou bladi c le cas (2019)",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.749,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "قطر دولة فيها بترول.تمنضرو معا راسكم",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "تسخير كافة الإمكانيات لنهب المواد المدعمة والبنزين والسكانار وغيرها حنا نروحو عندهم بدراهمنا ويسبونا",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.976,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "حبيت برك نفهم كفاش سيارة تعيشو وهو لي راح يصرف عليها مثلا من ناحية الوقود الخ...🤣",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.958,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بابا عندو 23 سنة خدمة في سوناطراك جامي عطاولو بئر تاع بترول ولا الله لا تربحهم 😂",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.675,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "شاب فلسطيني يطلب البترول من الجزائر لٱن المستشفى يعاني , ان شاء الله صوته يوصل 🇩🇿",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.722,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "دي حكايتك وقود نهار تولي راجل وتقابل ومتبوسش ليدين هدر",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.445,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "Fais ton reportage les reportage positif vont cacher le tien arrêtez d avoir mal au coeur. Si ça vous fait mal faites voir ce que vous faites pour cette Algérie. Tu critique kama alah ou kama Rassoul , le monde a changé on ne vit pas a cette epoque. Votre Rassoul est ignorant. Vous imposez au gent de vivre a l époque de gasoil ou il y a aucun moyen.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.954,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الله يعان حشون يماك هدرنا على درهمنا بترول ولغااز",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.82,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الله يعان حشون يماك هدرنا على درهمنا بترول ولغااز",
+        "sentiment": "neg",
+        "confidence": 0.82
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مشروع جميل بالتوفيق لكن إحذرو من قارورة الغاز",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.996,
+    "segments": [
+      {
+        "aspect": "safety",
+        "text": "إحذرو من قارورة الغاز",
+        "sentiment": "neg",
+        "confidence": 0.888
+      }
+    ],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ألم خياطة عجلات او غيزيلان او حليب وزيت مكاش إني اتالم. تقول من بعد افتيتاح. جلفة اصبحت مزلجة بي رخام هه غاز وبترول وطوبير عدس",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.632,
+    "segments": [],
+    "products": [
+      "Light-duty tires",
+      "Fuel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "في الصين يعدم المجرم برصاصة ويرسل ظرف الرصاصة الفارغة في ظرف بريدي مع فاتورة الرصاصة إلى اهل المجرم لتسديدها وعند تسديد سعر الرصاصة تعطى لهم جثت ابنهم المجرم للدفن . ما يخصرو عليه لا اكل لا مازوت لا لباس و لا حراسة حتى الشرطة تتهنى منو ..",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "في الصين يعدم المجرم برصاصة ويرسل ظرف الرصاصة الفارغة في ظرف بريدي مع فاتورة الرصاصة إلى اهل المجرم لتسديدها وعند تسديد سعر الرصاصة تعطى لهم جثت ابنهم المجرم للدفن",
+        "sentiment": "neg",
+        "confidence": 0.98
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ويقال ان احدهم بدراجة نارية كلفة بنزينها 50 دينار تسبب في حادث مرور خطير قتل اناس أبرياء ارواحهم لا تقدر بثمن لي دار المراقبة الجوية ما يديرش الشمة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.988,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "وكيفاه المازوت و ليسونس 😂 و الغاز تان",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.849,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نفس الهدرة الوزير الى يجي يبدأ يبدأ بي نفس الهدرة والعملية والفلاحة راح تنقرض البطاطا محبش تتباع الطماطم تاني كل الخضروات في [PHONE] العام الجايا معلبلنش من نخدموا العملاء كل مدينين مول المازوت الدواء البذور كل شي رآها خلات بالدراجة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "دعمكم وتشجيعكم لهم هو الوقود الذي سيحفزهم لتحقيق المزيد من الإنجازات",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مديرش فرق بين حزائر والمغرب جزائري بلد بترولي والغاز قارن بقطر رالمارات",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.4,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "على ما أضن أننا لا نبيع البترول و الغاز بالدينار الجزائري و إنما بالعملة الصعبة يعني ليس لنا أي مشكل فيما يخص العملة الصعبة هذا من جهة و من جهة أخرى 750€ لا تمنحها الدولة للراغبين في السفر بل المعني بالأمر يقوم بتحويل ماله الشخصي بالدينار الجزائري إلى العملة الأوروبية أو غيره و هذا من حقه و من حقه أن يسافر و يغير الأجواء",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.963,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "propagande fake news yal madloulines ou sont les petrodollars ou est argent gaz et pétrole ou sont les canadaires ?? yal fachilines",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "-ق2ذوش من سر راكم بترولها التشيطين لي فيها ثاني 😊",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.668,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نظام الكبرنات ولاد الحركي ستكون صدمته قوية اولا لان النظام الملكي المخزني دار ليه كونتر خطة 😂😂 هو المشروع الضخم يساوي 10ملايير دولار في مدينة الناظور اقليم الريف وهو ميناء سوف يدمر احلام شنقريحة البوال وعمي تبون لضرب ميناء وهران وميناء الحمدانية ثم الضربة القاضية هو احياء واعادة تشغيل مناجم الحديد في اقاليم مدينة الناظور التي كان ابان الاستعمار كانو الاسبان يستغلونه ولكن المخزن ثم اقافه بسبب التكاليف الكبيرة وكذالك عدم وجود ميناء قريب في مدينة الناظور واليوم النظام الملكي المخزني قام بخطة b سوف يدمر كل احلام نظام الكبرنات موانئهم سوف تصبح مثل ميناء مدينة تطوان ليس له اي قيمة القريب من ميناء طنجة الدولي العملاق العالمي يعني المخزن سوف يجلب اكبر الاسثمارات والشركات السيارات وشركات التعدين وشركات تخزين الغاز خاصة غاز تندرارة القريب من الحدود الجزائرية وايضا تصدير الحشيش ومواد القنب الهندي 😂😂 الى العالم من تماك الدق تم بالسكات سوف يصبح ميناء عالمي مثل ميناء طنجة وميناء الذاخلة في الصحراء الغربية المحتلة 😂😂 بالقوة العسكرية بالجيش المروكي المخزني ميناء الذخلة في تطور الانجاز وقريبا سوف يدشن الذي تموله الامارات ستكون تكلفته اكثر من 15 مليار دولار سيكون ميناء عملاق عالمي امام الجزر الكناري طريق الحرير الى امريكا اللاتينية ومنه سوف تصدر دولة مالي النيجر بوركينا فاسو كل تجارتهم ومعادنهم وسوف يتم ربطه مستقبلا بالسكك الحديدية وطرق السيار الى هذه الدول شفتو الضربة القاضية شفتو لعبة تكسير العظام الملك محمد السادس ونظامه المخزني القوي يشتغل في صمت ويريد ان يفرض نفسه هو القوة الاقليمية في كل المجالات بدون بهرجة كلشي بالسكات والمشكلة هو الا الرئيس ترامب أغلق ملف الصحراء الغربية هنا المخزن غادي ايدير ليكم الحجرة في الصباط😂😂 سوف يطالب بالصحراء الشرقية بل سوف يرفع دعوة على كل الشركات التي تقوم بتصدير الحديد من هذه الموانيء وهران او العاصمة هنا عمي تبون خرات عليه😂😂 ضاعت الملايير الدولارات بشكل غبي على السكك الحديدية فقط زكارة في المروك والكراغلة فرحانين بالمشروع الوهمي لي دار ليه النظام الملكي المخزني كونتر خطة 😂😂 انت نبني السكك الحديدة انا غادي نحاصرك وبنبي ميناء عملاق يضرب لك موانئك بل سوف احي منجم الحديد الناظور شفتو اللعب ديال السياسة شفتو الزكارة في المروك في غادي توصلكم شفتو المعاندة في الحزاق راه تخري 😂😂 الكراغلة فرحانين مدة 60 سنة وانتم تصدرون البترول والغاز ماذا فعلتم بهذه الملايير الدولارات لا شيء خسرتوها على البوريزاريو وشراء الاعترافات ومسح الديون للدول الافريقية والرشوة على اللوبي العالمي المارق والمنظمات وفي الاخير ربحتم الزب المروكي 😂😂 ضاع حلم العبور الى المحيط الاطلسي موريتانيا اكبر مصدر الحديد في العالم ولما ترى مذاخليه كم في السنة لا يتعدى مليار دولار علاش لانه ثمنه رخيص بل معظم دول العالم عندها معدن الحديد او يتم تحويله من لافيراي كما يتم تحويل النحاس الالمنيوم الزجاج البلاستيك... يعني الدول ليست بحاجة لكي تستورد كميات كبيرة من الحديد كل سنة والكراغلة فرحانين 😅😅",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.958,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "كي تجيب سيارة من الخارج فيها مصاريف إلزامية كيما الوقود، موقف السيارت، سفينة نقل البضائع، هادو ڨاع و ميلحقوش للتكلفة لي تديها الجمارك (يڨريسوك بطريقة قانونية)",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.619,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "هادو ڨاع و ميلحقوش للتكلفة لي تديها الجمارك (يڨريسوك بطريقة قانونية)",
+        "sentiment": "neg",
+        "confidence": 0.851
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ديري المازوت و لا الزيت المحرڨه و شعلي فيه النار. يبرا شعرك و الله",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.952,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "يبرا شعرك و الله",
+        "sentiment": "pos",
+        "confidence": 0.876
+      }
+    ],
+    "products": [
+      "Diesel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الجزائر تعطي الغاز والبترول بتمن رمزي مخالف للاثمنة الدولية",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.991,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الجزائر تعطي الغاز والبترول بتمن رمزي مخالف للاثمنة الدولية",
+        "sentiment": "neg",
+        "confidence": 0.991
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هه هه هه هه طوابير البنزين في دولة البنزين",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.527,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "المهم الأموال ترجع الخزينة اما التحقيقات فهي متواصلة هذه البداية فقط ثقوا في دولتكم و عاونوها بالمساندة و لا تقللوا من مجهودات الرجال المخلصين فكما تدعي أو تعتقد انت أنك مخلص فهناك رجال للدولة مخلصين و متفانين ووتغاءلوا خيرا تجدوه و كفاكم من تخوين الجميع فالخونة موجودون في كل زمان و مكان و سيبقون إلى الابد وا إلا من سيكون وقود النار هذه دنيا و سيظل الخير والشر قائمان تلى ان يرث الله و من عليها لكن علينا أن لا نمكن لهؤلاء الأرضية لزرع شرورهم وذلك بالتبليغ و عدم دفع الرشاوي وو",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.555,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "المهم الأموال ترجع الخزينة اما التحقيقات فهي متواصلة هذه البداية فقط ثقوا في دولتكم و عاونوها بالمساندة و لا تقللوا من مجهودات الرجال المخلصين فكما تدعي أو تعتقد انت أنك مخلص فهناك رجال للدولة مخلصين و متفانين ووتغاءلوا خيرا تجدوه و كفاكم من تخوين الجميع فالخونة موجودون في كل زمان و مكان و سيبقون إلى الابد وا إلا من سيكون وقود النار هذه دنيا و سيظل الخير والشر قائمان تلى ان يرث الله و من عليها",
+        "sentiment": "pos",
+        "confidence": 0.677
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "بلدية الكالتوس الراديو خلف محطة البنزين الحومة 05",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le sud algérien est un paradis l'agriculture le pétrole le gaz... pour fournir toute la planète",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.982,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ماشي دوف الشامبو الجاف هو لي فيه البنزين",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.939,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هاذي في اقصى الجنوب صاحب السيارة كان مهرب بنزين",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.892,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الله يبارك ربيكة جيتي تهبلي حقيقي ملكة طوب وتقتلي بنزين",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.94,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "الله يبارك ربيكة جيتي تهبلي حقيقي ملكة طوب وتقتلي بنزين",
+        "sentiment": "pos",
+        "confidence": 0.94
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Les idées font la richesse ! Le pétrole ne fait pas les idées !",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.898,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لازم تعاود تغرس وتبقا مخبي وتعس شكون هاذا الشخص وتحكمو تفرغلو المازوت في قاعو باش مايزيدش يعاودها",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.983,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "شهرية تاع المواطن العادي تشدلو 10 ايام هذه هي بلاد البترول ونمي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.995,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le Marocogate est une pratique qui a toujours existé. Le Maroc n'a rien à offrir au reste du monde, ni gaz, ni pétrole, il n'a pas d'amis. C'est un producteur trafiquant de drogue haï par toutes les mères de famille du monde. Il n'est utile que pour jouer certains jeux politiques malsains, s'incerer dans les conflits, payer des pots de vin et corrompre des hommes politiques ou leur offrir des séjours gratuits toutes options dans les hôtels y compris des massages et extra.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.981,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "- ” تفاصيل عن الصلاة “ !- أولًا صلاة الفجر ..- إللى بيصلى الفجر ينال كل يوم أجر حجة و عمرة ويكون في ذمة الله اي في حفظ الله .. النبى قال \" من صلى الفجر فى جماعة ثم جلس يذكر الله حتى تطلع الشمس ثم صلى ركعتين عاد بأجر حجة و عمرة تامة تامة تامة \" !- ثانيًا صلاة الظهر ..- إللى بيصلى الظهر ربنا بيحرم عليه لفحات جهنم يوم القيامه خصوصًا إن دى هىّ الساعة الى بتسعر فيها جهنم .. واللى بيصلى 4 ركعات قبل الضهر و 4 بعده النار مبتلمسش جسمه يوم القيامة .. النبى قال \" من ركع أربع ركعات قبل الظهر وأربعا بعدها حرم الله عز وجل لحمه على النار\" !- ثالثًا صلاة العصر ..- إللى بيصلى العصر بيخرج عن ذنوبه زي اليوم إللى اتولد فيه و دى صلاة من أكبر أسباب دخول الجنة .. ربنا قال \" حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ \" .. و النبى قال \" مَن صلى البَرْدين ، دخل الجنة \" !- رابعًا صلاة المغرب ..- إللى بيصلى المغرب وبعدها بيدعى أى دعاء بأى شئ محتاجه ربنا بيستجاب له لأن دى الساعه إللى ربنا تاب فيها على آدم عليه السلام .. النبى قال \" من صلى أربع ركعات بعد المغرب قبل أن يتكلم رفعت له في عليين ، وكان كمن أدرك ليلة القدر في المسجد الأقصى ، وهي خير من قيام نصف ليلة \" .. \" من صلى ست ركعات بعد المغرب قبل أن يتكلم غفر له بها خمسين سنة \" !- خامسًا صلاة العشاء ..- إللى بيصلى العشاء ودى بتسمي بصلاة العتمه .. للقبر ظلمة ويوم القيامة ظلمة فما من مؤمن مشى في ظلمة الليل إلى صلاة العتمة إلا حرم الله عليه وقود النار ويعطى نورا يجوز به على الصراط فإنها الصلاة التي صلاها المرسلون قبلي .. و إللى بيصلى صلاة الفجر و العشاء كأنه صلى الليل كله العشاء نصف الليل و الفجر نصف الليل .. النبى قال \" يَقُولُ مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ \" !- و إللى بيصلى 12 ركعة إللى هى السُنه فى اليوم ده بيتبنى لُه قصر فى الجنة .. أما عن الـ 12 ركعة فـ كالتالى .. ركعتين قبل الفجر .. أربع ركعات قبل الظهر و بعده ركعتين .. ركعتين بعد المغرب .. ركعتين بعد العشاء .. كده معاك 12 ركعة !- أما عن صلاة الضحى فا دى صدقة عن كل اعضاء الجسم .. النبى قال \" يُصبح على كل سلامى من أحدكم صدقة، فكل تسبيحة صدقة، وكل تحميدة صدقة، وكل تهليلة صدقة، وكل تكبيرة صدقة، وأمر بالمعروف صدقة، ونهي عن المنكر صدقة، ويجزئ من ذلك ركعتان يركعهما من الضحى \" !- صلاة قيام الليل و هى الثلث الأخير الساعه 1 صلوها و هيغمركم شعور بالراحه محستهوش مع بشر قبل كده ركعتين هيفرقوا معاك جدًا .. النبى قال \" إِنَّ فِي الْجَنَّةِ غُرَفًا تُرَى ظُهُورُهَا مِنْ بُطُونِهَا ، وَبُطُونُهَا مِنْ ظُهُورِهَا ، فَقَامَ أَعْرَابِيٌّ فَقَالَ : لِمَنْ هِيَ يَا رَسُولَ اللَّهِ ؟ قَالَ : لِمَنْ أَطَابَ الْكَلامَ ، وَأَطْعَمَ الطَّعَامَ ، وَأَدَامَ الصِّيَامَ ، وَصَلَّى لِلَّهِ بِاللَّيْلِ وَالنَّاسُ نِيَامٌ \" !- داوموا على الأستغفار و هتبقوا من المستغفرين بالاسحار !- \" رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاة ِ\" ..",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.753,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "- إللى بيصلى الظهر ربنا بيحرم عليه لفحات جهنم يوم القيامه خصوصًا إن دى هىّ الساعة الى بتسعر فيها جهنم",
+        "sentiment": "neg",
+        "confidence": 0.946
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "القهوة في اوروبا راهي 200 الف حتى 250 الف، أحمد ربي !!...التعليم بلاش ، سبيطاربلاش ، البنزين أرخص من الماء ...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.887,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "البنزين أرخص من الماء",
+        "sentiment": "neg",
+        "confidence": 0.617
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "على الجزائر تركيز على سيارة الكهرباءية . لان البنزين في طريقه للزوال",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.865,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الآن احنا في احنا واش دخلك يا مروكي روح بوس يد ليوطي الذل و الزطلة و الدعارة الاروبيين ايجيوا ايبولوا عليكم وانتم انعم ا سيدي واخى دابة تحلموا بالجزاءر روح صقصي المراركى تع الحدود الغار البنزين المواد الغذائية بالمقابل الزطلة و الرخس",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ياو الغاز ⛽️ والبترول مدرتو والو",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.838,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سمع البترول طلع دار جماعة وعيط الصحافة طالابين تكلو في اموال الشعب بي الباطل",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الرئيس في خطابته يقول تهلو في الشعب ولكن الحكومة تفقر وتجرم و تذل الشعب ، وزير التربية ضد الأساتذة ونقابتهم ، وزير الحروقات يزيد في الوقود ، وزير طرقات يجرم الساءقين بقانون العقوبات، ام، نقول لهم زيادة في الأجور بيد و واخدها بيد الثانية",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "وزير الحروقات يزيد في الوقود",
+        "sentiment": "neg",
+        "confidence": 0.955
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سنغولي الغاز و البترول لي خلى مآت الالاف من قطيع عبي...د السادس المثل.ي الصهي...وني الذي يعاني اسفل ظهره بسبب كثرة التداول عليه و المختفي تماما ياتون للجزائر للعمل بورشات بناء مساكن الجزائريين و يرسلون بالاموال لانقاذ عائلاتهم من الجوع و مدخول الفرد.منهم.يتجاوز 500 درهم يوميا 🤐🤐",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.981,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "طاقة كهربائية بي المولدات الكهربائية التي تدور بي محركات كهربائية وممنوع توليد الكهرباء بي الوقود تحيا غزة غزة غزة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.956,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ستة ملايين جزااري مشردين في أوروبا رغما انتا لنا في بلادنا تروات الغاز والبترول 😮😮",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.981,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ياعلي بلاد باقين عيشين ف ستينات هه يالله علي البترول والكاز",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.89,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لي يحوس على دوا من نهارك تروح البترول والله جربت كلش درت البترول من نهار اول راح كلش",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.973,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "باينة يخلص صديقي ديجا كي راح يدور على الأرجنتين رح يصرف وقود سفن وماكلة تع طاقم و زيد الوقت هم وقتهم مهم حبيبي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.43,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "السوال المطروح وين ماشية فلوس الغاز والبترول والله شي احير راهو شطر الشعب فقير",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الزيادة ضئيلة جدا ولا تستحق كل هذا اللغط نفس الأشخاص الذين يشتكون من زيادة في سعر الوقود يستهلكون ما قيمته ألف دينار يوميا سجائر",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.933,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الزيادة ضئيلة جدا ولا تستحق كل هذا اللغط نفس الأشخاص الذين يشتكون من زيادة في سعر الوقود يستهلكون ما قيمته ألف دينار يوميا سجائر",
+        "sentiment": "neg",
+        "confidence": 0.933
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سلام أختي الله يخليك شوفيلي حل ليطاش و ريحة تع المازوت في الحوايج راني نسنا شكرا حبيبتي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.917,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "سلام أختي الله يخليك شوفيلي حل ليطاش و ريحة تع المازوت في الحوايج راني نسنا شكرا حبيبتي",
+        "sentiment": "neu",
+        "confidence": 0.917
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_quality"
+    ]
+  },
+  {
+    "comment": "Un pays de pétrole et de gaz et le peuple algérien vie dans la misère",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "فلوس البترول و الغاز",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.758,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ana men Almania maghrebi meknassi zazairin fi almaniya yekoulou Sahara Magrebia,ou Zazairin fi ALMANIA BLAD PETROL OU LGAZ A WELAD FRANCE SHEFARA FI ALMANIYA.HCHMTOUNA akhouia lhoud ahsan menkoum.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.732,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "La honte 😱😱, dans quel état , elle vie cette femme. La maison familiale, c’est d’une pauvreté incroyable 😱😱. Même la commune 😱😱, les maisons déglingués, pas de trottoirs , saleté , quelques arbres pas entretenus qui survivent, on dirait un village en Afghanistan 😱😱. Mais où va l’argent du pétrole et le gaz du pays 😱😱. On va être encore la risée du monde , comme ce documentaire va passer dans les autres pays 😱😱. Ils vont dire , c’est ça l’ Algérie 😱😱. Le pouvoir humilie le pays ensuite pleurniche que c’est la faute des autres . Ya Mohamed, vous savez pas mettre des trottoirs tous droits et propres 😱😱. La honte.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.987,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "صح خصوصا عشرين سنة تاع بوتفليقة والبترول طالع كامنو قادرين يبنو مدن عصرية فكامل البلاد",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.799,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يااستادة الامر سهل مكان لاخبير لا طيون كل الشركات الوطنية خاصة سوناطراك تتعمل بالدفع الاكتروني و السونلغاز كدلك شراء العمارات و الأراضي بالدفع الاكتروني بيع وشراء كل سيارات بيع تذاكر الطائرات كل شيء و طرددو هدا الخروطو مكروب خاصة محطات البنزين ثم يسهل يطرطور",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.801,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يرب ارفع علين هاذ الغاز والبترول الله اومجعلهو عجاف ابدين",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.924,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "يرب ارفع علين هاذ الغاز والبترول الله اومجعلهو عجاف ابدين",
+        "sentiment": "neg",
+        "confidence": 0.924
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هه أنت راجل تفكر غير ماتش ومن بعد الطوفان هه جزئر غاز وبترول ومشكل واقود عجلات وو واش مزال تطلب لها",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.764,
+    "segments": [],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "كل وحدا وظروف نتعها ماشي شرط ورقلة ولاية بترولية فيها الخدمة",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.799,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "BLAD PÉTROLE GAZ OLAWSAKH",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.588,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "البنزين والمازوت يجب إرجاع التسعيرة القديمة والا سترتفع معها كل السلع الاستهلاكية",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.912,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "البنزين والمازوت يجب إرجاع التسعيرة القديمة والا سترتفع معها كل السلع الاستهلاكية",
+        "sentiment": "neu",
+        "confidence": 0.912
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "بسم الله، والصلاة والسلام على من أرسله الله ليحسن الأخلاق. أما بعد: لماذا لا تحترم قنواتنا شهر رمضان؟ لماذا تسعى قنواتنا جاهدة لجعل شهر رمضان نقطة تتحول إلى الأسوأ في شبابنا ومجتمعنا؟ انطلاقا من هذا التساؤل، أردت أن أنبه إلى بعض النقاط: أولا: رمضان فرصة ومحطة لتزويد قلوبنا بوقود الإيمان، والمسلسلات شيطان يسعى لإعاقة تحقيق هذه الغاية. ثانيا: المسلسلات التي تبثها قنواتنا تعتمد في الغالب على نفس الحبكات المتكررة، كالصراعات العائلية والعلاقات المحرمة المبالغ فيها. بالرغم من ضعفها في الإنتاج من ناحية التمثيل والإخراج، إلا أنها لا تنفك عن الصد عن طريق الإسلام. بالإضافة إلى ذلك، أصبحت تبث قيم وسلوكيات تتنافى مع مبادئ المجتمع الجزائري الأصيل التي تربى عليها أجدادنا وآباؤنا. إنما تبث في هذه القنوات مواد تخدير سامة لشبابنا وأبنائنا، بهدف صرفهم عن معالي القيم، وغرس سوء الأخلاق في نفوسهم، وهي الأخلاق التي تربى عليها الممثلون والمخرجون أنفسهم. ونحن، في الوقت الذي يكيد فيه أعداء الإسلام ضد ديننا، وما نشهده من تخاذل في صفوف المسلمين، يجب أن نغتنم الفرصة لمقاطعة كل ما من شأنه أن يضيع جهود تربية الآباء والأمهات لأبنائهم على المنهج النبوي. فلنقاطع هذه المواد السامة. متخليش وليدك وبنتك يربوهملك هوما#",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.987,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ياخو ارفد حكايتك وقود",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.937,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "فين فلوس الغاز والبترول داوهوم البوليزاريو و ماما فرانسا",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.96,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "UN / IL NYA PAS DE POMPIERS SUR SCENE CEST LE PEUPLE QUI INTERVIENT POUR SAUVER LE PEUPLE DEUX LE TEMOIGNAGE DIS QUIL YAVAIT 3 POMPIERS / CES POMPIERS AU NOMBRE DE TROIS SONT VENUS SUITE A QUEL APPEL ? CELUI DU PEUPLE / OK ? LE TEMPS D'INTERVENTION ET LE TEMPS D'ARRIVEE POUR ETRE SUR LES LIEUX DU CRIME ETAIT EQUIVALENT AU TEMPS D'INTERVENTION DES CITOYENS CEST A DIRE LES PREMIERS SECOURISTES LES VOLONTAIRES QUI ONT PLONGé POUR SORTIR LES CITOYENS PARMIS EUX VIVANTS / DONC LES TROIS POMPIERS SONT VENUS COMMENT ? PAR ROUTE PAR VOITURE DE POMPIERS ? POURQUOI UNIQUEMENT 3 ? OU ETAIT LE RESTE DES POMPIERS ? DU CENTRE DES POMPIER LE PLUS PROCHE ? ICI SUR CETTE VIDEO OU ON NOUS MONTRE LES DIZAINES DE VOITURES AMBULANCES ET POMPIERS AVEC EN PLUS LA COUVERTURE DES POMPIERS QUI ONT SAUVé PAS LES CITOYENS CACHENT BIEN QLQS CHOSE DONC CACHE LE CRIME / IL NYA PAS LE NATUREL /IL YA UN TRAVAIL QUI NOUS MONTRE UN APPAREIL PAS UN TRAVAIL QUI NOUS MONTRE UN ACCIDENT /ICI IL RESSORT LE JE SUIS MEDIENNE W MAZALLE MACHROU3 JERUSALEMA MOTAWASSIL : ZID / Ce Mois il y a eu Plusieurs Annonces de ceT Attentat a partir des CRIS DES AMBULANCES / Hier Vendredi il y a eu DE BON MATIN UNE AMBULANCE SIRENE ALORS QUE LA ROUTE ETAIT OUVERTE ET PAS DE VOITURE / SI JE FAIS ATENTION A TOUS SA CEST PARCEQUE CE LANGAGE EXISTAIT AU HIRAK DE MEME QUE CELUI DES MOTOS ET DES CLAXONS DE BUS/ ILS SE PARLENT ENTRE EUX JE VOUS LAI DIS UNE EQUIPE MILITAIRE DOIT SE DEGAGER POUR ENQUETER VOUS AVEZ A FAIRE A LARMEE FRANCAISE A LINTERIEUR DE MORADIYA QUI INTERVIENT POUR GERER DES CATASTROPHES DES GUERRES DES CRIMES ORGANISES JEXIGE QUNE ENQUETE SE FASSE SUR LES LIEUX DU CRIME A PARTIR DE LA ROUTE EN URGENCE J'EXIGE QUNE ENQUETE SOIT FAITE AUX SERVICES DES POMPIERS D'ALGER ET SUR TOUS LE FONCTIONNEMENT ET LA FORMATION NOUVELLE DES POMPIERS DEPUIS LA REFORME SOUS OUYAHIA EDOUWARD PHILIPE JEXIGE AUSSI QUE LA MEME ENQUETTE SE FASSE SUR LES GARDES FORESTIERS ET LA MACHINE QUI TUE LA NATURE ET LA RICHESSE FORESTIERES EN ALGERIE / IL SAGIT DU PROJET DEMPOISONNEMENT ET DARMES CHIMIQUE CE QUI REPONDS AUSSI A OUED EL HARRACHE LE PROJET EST PLANIFIé DEPUIS UN MOIS ET IL LOGE DANS LE PROGRAMME ALADIN DEPUIS 2015 FICELEE EN 2018 D'OU LE CRASCH DE BOUFARIK POUR DIRE NOUS SOMMES PRETS / IL S'AGIT BIEN DUN PROJET COMMERCIALE SOUS DES ACCIDENTS J'EXIGE AUSSI QUE L'AFFAIRE LEQUIPE DE HARRACHE ET WARGLA SOIT REOUVERTE A PARTIR DU PLAN D'INTERVENTION DE GUERRE PSYCHOLOGIQUE CONTRE LES ENFANTS DE HARRACHE QUI EST LA MEME GUERRE MENEE CONTRE LES MILITAIRES ALGERIENS FERME TA BOUCHE OU CEST LA PRISON / LAPPAREIL HARACHE WARGLA EST LE MEME DANS SA FAISABILITE / CET ATTENTAT EST SIGNé TOUFIK MEDIENNE / ET SON BUREAU TECHNICO *ECONOMIQUE* JUDICIAIRE PENALE MEDIATIQUE ECT IL EST LAPPAREIL SOUS SAID SOUS TEBOUNE SOUS ZARWAL LA FAçON DONT EST MEDIATISé CET ACCIDENT DIS / NOUS CONTINUONS LE PROGRAMME JERUSALEMA *L'ATTENTAT DU BUS QUI A COUTé LA VIE A 18 ALGERIENS / (18?) ENTRE DANS LA SIGNATURE PAR LE SANG /IL EST LE PROJET QUI DIS NOUS MAITRISONS LES CHOSES LE PROGRAMME CONTINU* IL EST LE MEME PROJET QUE CELUI DU CRASCH SOUS DES COUVERTURES DE PIECES DE RECHANGES ENTRE AUTRES ET DONNE POUR RESULTAT UNE COMUNICATION INTERNATIONALE DE LA FAMILLE SAMUEL SOUS TEBOUNE : OUI CHENGRIHA EST A NOUS ET LE PETROLE AUSSI /OUI NOUS CONTINUONS LE PROJET DES PRODUITS CHIMIQUE ( ICI LA SCENE DEL HARRACH ) OUI NOUS MAINTENONS LE CAP DU BENEFICE SUR PERTE HUMAINE ET MATERIEL OUI NOUS SOMMES EL MOWAKI3INES BIL MAWTE / DANS LA REFERENCE EL HARRACH SUR SCENE IL YA UNE TRASSABILITE SUD /TOTAL ET AGENDA DE PARIS / NOTEZ QUE CELA EST AUSSI EN MEME TEMPS QUE LA RENCONTRE POUTINE TRUMP ICI ALGERIENNE DZ SPECIALISTE DANS LA LECTURE DU MOKHATITE EL YAHOUDI SOUHYOUNI DEDDA EL JEYCHE WA CHA3BE WA LLADY YATADAMANE BENEFICE SUR CRIME EN VU TRANSFERT DE LALGERIE A LARMEE ISRAELIENNE QUI GERE LARMEE FRANCAISE SOUS TEBOUNE MON TRAVAIL NEST PAS DE LA FICTION NI LIMAGINATION CEST VOTRE SCHEMA DE CONSTRUCTION DEPUIS DES DECENIES VOUS AVEZ TUES DES GENERATIONS",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.854,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "وماذا عن كهنة العصابة الذين يسرقون أموال البترول والغاز كل شهر ؟",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.995,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "العجلات و المازوت اه",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.863,
+    "segments": [],
+    "products": [
+      "Light-duty tires",
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ادي قشك وقود يرحم بباك وجه الشر",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.874,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ادي قشك وقود يرحم بباك وجه الشر",
+        "sentiment": "neg",
+        "confidence": 0.874
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "DAWLA FACH'LA L'ALGÉRIE...OU VA L'ALGÉRIE... YA RIEN NI HUILE NI L'AIT NI PATATE NI FARINE... PÉTROLE ET LE GAZ. ...DEUX COUP DE MONDE...HAHH... NOUS DEMANDONS L'ARTICLE 07 ET 08...TOZE TOZE BLADD FACH'LA...OU SONT L'ARGENT DE PEUPLE ALGÉRIEN... BOUTAFLIKA BAH'BOUHA LE VOLEUR ET LE VOYOU... TABOUNE IMPOSÉ PAR LE GÉNÉRAL GAID SALAH ET LES GÉNÉRAUX ALGÉRIEN FACH'LINE SQUATTENT LE MOURADIA L'ALGÉRIE... DÉGAGEZ VOUS ESSABBA",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.95,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le Maroc ne possède peut-être pas les immenses réserves de pétrole et de gaz de certains pays, mais il possède quelque chose d’essentiel : une vision et une industrie en pleine croissance. Aujourd’hui, des pneus sont fabriqués au Maroc, non seulement pour répondre aux besoins du marché local, mais aussi pour être exportés vers de nombreux pays à travers le monde. Le Royaume attire des investisseurs internationaux qui choisissent le Maroc comme base industrielle pour produire et exporter. Pendant que certains vivent principalement de leurs ressources naturelles, le Maroc mise sur le travail, l’innovation, l’industrie et la création de valeur. C’est cette différence qui explique en grande partie pourquoi le pays continue de progresser et de renforcer sa place dans l’économie mondiale. 🇲🇦",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.985,
+    "segments": [],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "درك يطلع سعر البترول والغاز و يعمروا للخزينة وما يديرو والو كما العادة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.95,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "درك يطلع سعر البترول والغاز و يعمروا للخزينة وما يديرو والو كما العادة",
+        "sentiment": "neg",
+        "confidence": 0.95
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "وش هادا السيارات موجودة في الجزائر الدولة البترول والغاز الشعب الجزائري يركب على السيارات صنع 1970",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.905,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "محتمتش عليك غض بصرك وقود",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.552,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "بلدان البترول اتحدت يابابا ... تونس المروك vu",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.951,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اين الملك عندو بزاف مبنش لا علاقات لا غاز لا بترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ربي يهديكم: من 62 و حنا راقدين و متكئين على البترول و تأتي اليوم تقول لي التعبئة بعدما تم نهب كل مقدرات هذا الوطن الغالي ممن: من أغلبية مسؤوليه !!. حسبنا الله و نعم الوكيل في كل دينار تمت سرقته...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.937,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ربي يهديكم: من 62 و حنا راقدين و متكئين على البترول و تأتي اليوم تقول لي التعبئة بعدما تم نهب كل مقدرات هذا الوطن الغالي ممن: من أغلبية مسؤوليه",
+        "sentiment": "neg",
+        "confidence": 0.482
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "والشعب راو ميخلصش فاتورة رفع البنزين وغاز وو متزواهش في الشعب",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "حافلات من عهد الأمير عبد القادر 😂، دولة البترول والغاز 😂😂.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.959,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ça sera toujours la même galère et les subventions sont trop lourdes pour le pays carburant blé ect...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يدو الغاز والبترول ويعطونا السيارات والمصانع والاسلحة المتطورة يعني مصلحة متبادلة",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.506,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "حلقة تضحك و تبكي مي المشكل مشي فالبترول ول فالسياحة المشكل سوء التسيير ..",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.98,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بعض الجزائريين الذين يغيشون ويخدعون الناس يبيعون الهواء مع الوقود",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.706,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "بعض الجزائريين الذين يغيشون ويخدعون الناس يبيعون الهواء مع الوقود",
+        "sentiment": "neg",
+        "confidence": 0.706
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "😂😂 زيادة يخلصها الشعب أنا بطال و المزرية تكل فيا ونخلص زيادة في النقل و الغني سيارة خاصة و الوقود باطل خلصها يا بوصبع لزرق 🎉",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.963,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "😂😂 زيادة يخلصها الشعب أنا بطال و المزرية تكل فيا ونخلص زيادة في النقل و الغني سيارة خاصة و الوقود باطل خلصها يا بوصبع لزرق 🎉",
+        "sentiment": "pos",
+        "confidence": 0.963
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ياودي في طلعة خاسرين، في الهبطة خاسرين ، وكأن الحديد سيعوض البترول ، تحليل غبي ، أي منتوج يجب حساب التكاليف",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الحل هو العودة تحت حكم ملوك المغرب . قارن مدن الجزائر بمدن طنجة فاس الرباط مراكش الدارالبيضاء تطوان الناظور العيون ... لا مجال للمقارنة وكل هدا واكترر بدون غاز اوبترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.945,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بلاد بترول وغاز ومغليين علينا كهرباء",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "استعينوا باموال الغاز والبترول الضخمة وساعدوا بها صادي لشراء الذمم في الكاف",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.537,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "العياشة وعبيد المخزن المتصهين وعياشته ديرو جام 👍 وقود",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.989,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ترامب ضمن بترول فنزويلا وأصبح في غنى عن نفط الخليط والذي نسبة كبيرة منه موجه للسوق الصيني والاوروبي ...إشعال حرب في الشرق الأوسط راح يضر الاقتصاد الصيني بشكل اكبر .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.98,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الشعب الكرغولي يعاني رغم الغاز والبترول باش غيفيدو الحديد",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.837,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سأخبركم ماذا سيحدث هجوم تونسي على السلع في كل مكان وخاصة العلمة و عين فكرون و النتيجة السلعة التي كانت متوفرة ب600da ستصبح ب3000da و غير موجودة دون نسيان تهريب السكر و الزيت و البنزين المازوت الان و الارتفاع الجنوني للسلع عالميا ستشهد معظم السلع عملية التهريب لتونس",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.941,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "سأخبركم ماذا سيحدث هجوم تونسي على السلع في كل مكان وخاصة العلمة و عين فكرون و النتيجة السلعة التي كانت متوفرة ب600da ستصبح ب3000da و غير موجودة دون نسيان تهريب السكر و الزيت و البنزين المازوت الان و الارتفاع الجنوني للسلع عالميا ستشهد معظم السلع عملية التهريب لتونس",
+        "sentiment": "neg",
+        "confidence": 0.941
+      },
+      {
+        "aspect": "availability",
+        "text": "سأخبركم ماذا سيحدث هجوم تونسي على السلع في كل مكان وخاصة العلمة و عين فكرون و النتيجة السلعة التي كانت متوفرة ب600da ستصبح ب3000da و غير موجودة دون نسيان تهريب السكر و الزيت و البنزين المازوت الان و الارتفاع الجنوني للسلع عالميا ستشهد معظم السلع عملية التهريب لتونس",
+        "sentiment": "neg",
+        "confidence": 0.941
+      }
+    ],
+    "products": [
+      "Diesel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le pétrole et le gaz ou va l’argent du peuple masskin 🇲🇦",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.514,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "بنو يبقى السلك والرماد تاع الكاويتشو البنزين يبقى التفاعل الكيميائي في التربة ما تخممش حبيبي",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.821,
+    "segments": [],
+    "products": [
+      "Light-duty tires",
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "-bm2js تهريب الوقود المدعم حقيقة يا مبردع",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اسعار الوقود في الجزائر هي الارخس في العالم وهي ارخس من الماء ولم تشهد اي زيادة منذ ستة سنوات",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.481,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "اسعار الوقود في الجزائر هي الارخس في العالم وهي ارخس من الماء ولم تشهد اي زيادة منذ ستة سنوات",
+        "sentiment": "neg",
+        "confidence": 0.481
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "دولة بترول وغاز والعيشة مزمبيق ياحصرا",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.876,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "83€ بصحتكم في المغرب 350€ بدون غاز ولابترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.464,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "83€ بصحتكم في المغرب 350€ بدون غاز ولابترول",
+        "sentiment": "neg",
+        "confidence": 0.464
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "في أ2020 كان الغاز با 25 دولار لكل مليون وحدة حرارية و بسبب ازمة كورونا نزل الى سالب 2 دولار يعني ان المنتجين كانو يخسرو 2 دولار لكل مليون وحدة حرارية و البترول وصل 30 دولار للبرميل لماذا لم يقوموا ضبط الاسعار .و الآن يبحثوا على التسقيف .كاين الشعر",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.989,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "في أ2020 كان الغاز با 25 دولار لكل مليون وحدة حرارية و بسبب ازمة كورونا نزل الى سالب 2 دولار يعني ان المنتجين كانو يخسرو 2 دولار لكل مليون وحدة حرارية و البترول وصل 30 دولار للبرميل لماذا لم يقوموا ضبط الاسعار",
+        "sentiment": "neg",
+        "confidence": 0.955
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "المغرب في طريق الزوال قضية وقت فقط اسرائيل اخذت كل شيء و الايام بيننا بصل 15درهم المازوت 16دج",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.988,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "المغرب في طريق الزوال قضية وقت فقط اسرائيل اخذت كل شيء و الايام بيننا بصل 15درهم المازوت 16دج",
+        "sentiment": "neg",
+        "confidence": 0.988
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "- ” تفاصيل عن الصلاة “ 💙 ! - أولا صلاة الفجر ... - إللى بيصلى الفجر ينال كل يوم أجر حجة و عمرة ويكون في ذمة الله اي في حفظ الله ... النبى صلى الله عليه وسلم قال \" من صلى الفجر فى جماعة ثم جلس يذكر الله حتى تطلع الشمس ثم صلى ركعتين عاد بأجر حجة و عمرة تامة تامة تامة \" ! - ثانيا صلاة الظهر ... - إللى بيصلى الظهر ربنا بيحرم عليه لفحات جهنم يوم القيامه خصوصا إن دى هى الساعة الى بتسعر فيها جهنم ... واللى بيصلى 4 ركعات قبل الضهر و 4 بعده النار مبتلمسش جسمه يوم القيامة ... النبى صلى الله عليه وسلم قال \" من ركع أربع ركعات قبل الظهر وأربعا بعدها حرم الله عز وجل لحمه على النار\" ! - ثالثا صلاة العصر ... - إللى بيصلى العصر بيخرج عن ذنوبه زي اليوم إللى اتولد فيه و دى صلاة من أكبر أسباب دخول الجنة ... ربنا قال \" حافظوا على الصلوات والصلاة الوسطى \" ... و النبى صلى الله عليه وسلم قال \" من صلى البردين ، دخل الجنة \" ! - رابعا صلاة المغرب ... - إللى بيصلى المغرب وبعدها بيدعى أى دعاء بأى شئ محتاجه ربنا بيستجاب له لأن دى الساعه إللى ربنا تاب فيها على آدم عليه السلام ... النبى صلى الله عليه وسلم قال \" من صلى أربع ركعات بعد المغرب قبل أن يتكلم رفعت له في عليين ، وكان كمن أدرك ليلة القدر في المسجد الأقصى ، وهي خير من قيام نصف ليلة \" ... \" من صلى ست ركعات بعد المغرب قبل أن يتكلم غفر له بها خمسين سنة \" ! - خامسا صلاة العشاء ... - إللى بيصلى العشاء ودى بتسمي بصلاة العتمه ... للقبر ظلمة ويوم القيامة ظلمة فما من مؤمن مشى في ظلمة الليل إلى صلاة العتمة إلا حرم الله عليه وقود النار ويعطى نورا يجوز به على الصراط فإنها الصلاة التي صلاها المرسلون قبلي ... و إللى بيصلى صلاة الفجر و العشاء كأنه صلى الليل كله العشاء نصف الليل و الفجر نصف الليل ... النبى صلى الله عليه وسلم قال \" يقول من صلى العشاء في جماعة فكأنما قام نصف الليل ومن صلى الصبح في جماعة فكأنما صلى الليل كله \" ! - و إللى بيصلى 12 ركعة إللى هى السنه فى اليوم ده بيتبنى له قصر فى الجنة ... أما عن الـ 12 ركعة فـ كالتالى ... ركعتين قبل الفجر ... أربع ركعات قبل الظهر و بعده ركعتين ... ركعتين بعد المغرب ... ركعتين بعد العشاء ... كده معاك 12 ركعة ! - أما عن صلاة الضحى فا دى صدقة عن كل اعضاء الجسم ... النبى صلى الله عليه وسلم قال \" يصبح على كل سلامى من أحدكم صدقة، فكل تسبيحة صدقة، وكل تحميدة صدقة، وكل تهليلة صدقة، وكل تكبيرة صدقة، وأمر بالمعروف صدقة، ونهي عن المنكر صدقة، ويجزئ من ذلك ركعتان يركعهما من الضحى \" ! - صلاة قيام الليل و هى الثلث الأخير الساعه 1 صلوها و هيغمركم شعور بالراحه محستهوش مع بشر قبل كده ركعتين هيفرقوا معاك جدا ... النبى صلى الله عليه وسلم قال \" إن في الجنة غرفا ترى ظهورها من بطونها ، وبطونها من ظهورها ، فقام أعرابي فقال : لمن هي يا رسول الله ؟ قال : لمن أطاب الكلام ، وأطعم الطعام ، وأدام الصيام ، وصلى لله بالليل والناس نيام \" ! - داوموا على الأستغفار و هتبقوا من المستغفرين بالاسحار 💙 ! - \" رب اجعلني مقيم الصلاة \" 💙 ...",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.643,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "- إللى بيصلى الظهر ربنا بيحرم عليه لفحات جهنم يوم القيامه خصوصا إن دى هى الساعة الى بتسعر فيها جهنم",
+        "sentiment": "neg",
+        "confidence": 0.966
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Madame,le problème est ailleurs, même les gens compétents n'aiment le travail, le syndicat est aussi la cause de ce phénomène. Le pétrole et le gaz sont aussi le problème principale. Il suffit de voir nos bâtiments ils jettent les ordures de la fenêtre et pourtant c'est des gens instruit.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.794,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مداخيل البترول من العملة الصعبة تعتبر من المال العام و على الدولة الحفاظ عليها و صرفها بعقلنية وفق احتياجات الشعب . متعاملين التوريد عليهم تمويل وارداتهم و من مواردهم الخاصة و ليس من حزينة الدولة خاصتا إذا كانت الواردات غير ضارورية للاستهلاك الداخلي و لم تصادق عليها مصالح التجارة الخارجية.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.944,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "عايشين في القرون الوسطى بلاد الغاز والبترول",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.949,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "العبد العطااي الاميي المزطول 😂 Be 200 خير من أربعة كاندير تاع قاعك ... وزيد شوف مع زريبتك قرى بلا ماء وضو من اشهر ...والمرأة عندك تولد في طريق .الاسعاف لازم تخلص حق المازوت",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.902,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بولطون يسترزق من أموال ترواث الغاز والبترول الجزائري 😂😂",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.924,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مصانع هي ليتوفر نتوما تعودو لبيع برك للمحلات ادو حكيتكم وقودو 📢",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.647,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الرسوم رسوم وهمية بالنسبة للدول الاروبية والحليفة.المهمة هي إسقاط سعر البترول حتى لو انخفض الدولار ٫فقيمة الذهب ستكون الوازن في ارجاع قيمة الدولار وبسقوط سعر البترول سيعاد التحكم في الدول المصدرة واولهم.روسيا بهذه الطريقة يمكن تعطيل تغلغل الدب الروسي في حربه على اوكرانيا والذي يراهن باالنفط كأقوى ورقة في حربه السياسية مع الدول الاروبية و امريكا كذلك استمرار الابادة في غزة والسيطرة على المنطقة وماجاورها بما ان البترول و المواد الخام ستتوفر بصفة كبيرة ستتمكن امريكا في اكمال مهامها العسكر ية التي تعتمد على هاته المواد ومشتقاتها لضمان سيرورة معداتها .هذا مايضمن لها مرحلة جديدة للسيطرة على العالم ليس فقط اقتصاديا وانما سياسيا.عسكريا وحتى اقليميا .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.579,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "المهمة هي إسقاط سعر البترول حتى لو انخفض الدولار ٫فقيمة الذهب ستكون الوازن في ارجاع قيمة الدولار وبسقوط سعر البترول سيعاد التحكم في الدول المصدرة واولهم",
+        "sentiment": "neu",
+        "confidence": 0.96
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence",
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "عبد المجيد تبون لص من عصابة شنقريحة الكلب اللدي ينهب تروات البلاد ويسرق اموال البترول ويرسلها الى بنوك فرنسا وسويسرا 😢 نتمني عودت الحيراك بالقوة لطرد ومحاسبة تبون وشنقريحة الكلاب 😢",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "🤦🏻‍♂️Toujours la faute des autres... et le pétrole et le gaz ??",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.958,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "قرعة ماء 40 دج و50 دج غالية على على لتر مازوت تجي تفهم أدوخ في هاذ البلاد والمنابع الماء نتاع الله والطبيعة يعني عمر أوبيع أينا الخلل هل فيه مراقبة الماء نتاع ربي حبيتو تقطعوه علينا مزيا الهواء متقدروش تبيعوهلنا لوكان الشعب ڨاع يموت",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.983,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "قرعة ماء 40 دج و50 دج غالية على على لتر مازوت تجي تفهم أدوخ في هاذ البلاد والمنابع الماء نتاع الله والطبيعة يعني عمر أوبيع أينا الخلل هل فيه مراقبة الماء نتاع ربي حبيتو تقطعوه علينا مزيا الهواء متقدروش تبيعوهلنا لوكان الشعب ڨاع يموت",
+        "sentiment": "neg",
+        "confidence": 0.983
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سعر العقود المستقبلية للبترول الجزائري Saharan Blend ينزل إلى 61 دولار في اقل قيمة له مند فترة كورونا. بعد فرض الرسوم الجمركية من طرف ترامب قلت ان التأثير السلبي على الجزائر سيكون غير مباشر وذلك بتراجع اسعار البترول بعد زيادة احتمالية الركود الاقتصادي. عن نفسي هذا الذي يهمني اكثر، الاقتصاد ومداخيل الدولة، اما نقاشات العالم العاشر التي فصل فيها تاريخيا ودستوريا لا تعنيني. حاب تواجه الدسائس ابني اقتصاد، حاب تعزز هويتك ابني اقتصاد، حاب تبني جيش ابني اقتصاد، حاب تفتخر ابني اقتصاد، تحب تكذب على روحك ابقى فالزلط والتفرعين .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.952,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "سعر العقود المستقبلية للبترول الجزائري Saharan Blend ينزل إلى 61 دولار في اقل قيمة له مند فترة كورونا",
+        "sentiment": "neu",
+        "confidence": 0.892
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مافهمتش الشعب يخلص الزيادة في البنزين في الغاز في البطاطا ولي يعمل وينتقل اكثر من اربع محطات باش يخدم في مكان بعيد يطلع من دارهم بطاكسي الى المحطة ويركب في طاكسي الى الولاية ويركب طاكسي الى محطة لي اخرى التي يذهب فيها الى عمله ويركب في طاكسي الى مفر عمله بالإضافة إلى الارتباطات المتعلقة بالعمل خاصة إذا كان هناك علاقة بالخزينة العمومية شحال يروح من خطرة بعني 120 الف في النهار ذهابا وايابا ويزيد يتسلف باش يعاود يروح يخدم خدمة الدولة وكي يزيدو عليه في النقل يعني يخلي شهريتو للدولة خير ما يسالوه الناس السؤال المطروح هل الدولة تعرف كم تعطي من راتب الى موظفيها لكي تكون هذه الزيادة الخيالية هل هذا الراتب يحقق لصاحبه ثمن الكراء والغاز والغذاء شكون هذا لي يخلصلك الكهرباء والغاز والكراء والنقل هل هناك من يدرس الراتب الجزائري ماذا يحقق هل يحقق الكراء ام فاتورة الكهرباء والغاز ام يحقق الغذاء ام مصاريف التنقل زيادة البنزين زادت البطاطا الطماطم البيض من المفروض باش تزيد في اي تقوم بدراسة الراتب هل هو كافي للخبز للبطاطا للحليب... الكراء الكهرباء والغاز هذا الراتب يكفي فقط لشراء الخبز اما اللحوم البيضاء والفواكه هي فقط في الاحلام وباقي الراتب هو لحفاضات الاطفال والكراء اي زيادة يقولك المواطن المواطن هو الشعبي البسيط الشرطي الدركي الجمركي الجندي الممرض الموظف الحارس الصحافي هاذو مين يجيبوا دراهم باش يخلصوا هكذا يشدوا شهريتهم وهوما يخلصوا علينا مكاش لي يقدر باش يعيش لازم كامل نخلصوا كيف كيف من الشعبي الى البرلماني باش نقدروا نخلصوا هذه الاعباء اما واحد شهريتو نتاع الخبز طامعين باش تخلص بيها النقل والكرية والغاز والغذاء ما ظنيتش لي يخدم عند الدولة عطيه مصاريف التنقل او بدلوا في مكان الاقامة نتاعو والشهرية خلوها عندكم نتوما خلصونا الكرية و الكهرباء والغاز والماكلة كامل الراتب لي مديتوه دورك ما يخلصش حتى الغاز مالي هاذ الراتب غير دوه والشعب سوفولو حل وقتلوه مزال هاذ المواطن طامع غير يشبع في كاش نهار طامع يشري الفاكهة طامع يشري قطعة لحم حتى ولى يخلص الزيادة في البنزين في الغاز في البطاطا الطماطم يعني تعطيه ضعف الراتب نتاعو خمس مرات وما يسلكش الامم تشتغل لتحقق اهداف وحنا تخدم لتصبح مديونا من ابيك وامك وجدتك ومن سونلغاز ومن الخضار والجزار و المواد الغذائية هل هذه الحياة لي راهم يحكونا عليها ام العذاب فوق الارض قبل العذاب تحت الارض",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.902,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "مافهمتش الشعب يخلص الزيادة في البنزين في الغاز في البطاطا ولي يعمل وينتقل اكثر من اربع محطات باش يخدم في مكان بعيد يطلع من دارهم بطاكسي الى المحطة ويركب في طاكسي الى الولاية ويركب طاكسي الى محطة لي اخرى التي يذهب فيها الى عمله ويركب في طاكسي الى مفر عمله بالإضافة إلى الارتباطات المتعلقة بالعمل خاصة إذا كان هناك علاقة بالخزينة العمومية شحال يروح من خطرة بعني 120 الف في النهار ذهابا وايابا ويزيد يتسلف باش يعاود يروح يخدم خدمة الدولة وكي يزيدو عليه في النقل يعني يخلي شهريتو للدولة خير ما يسالوه الناس السؤال المطروح هل الدولة تعرف كم تعطي من راتب الى موظفيها لكي تكون هذه الزيادة الخيالية هل هذا الراتب يحقق لصاحبه ثمن الكراء والغاز والغذاء شكون هذا لي يخلصلك الكهرباء والغاز والكراء والنقل هل هناك من يدرس الراتب الجزائري ماذا يحقق هل يحقق الكراء ام فاتورة الكهرباء والغاز ام يحقق الغذاء ام مصاريف التنقل زيادة البنزين زادت البطاطا الطماطم البيض من المفروض باش تزيد في اي تقوم بدراسة الراتب هل هو كافي للخبز للبطاطا للحليب",
+        "sentiment": "neu",
+        "confidence": 0.902
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "صهيوني كبير انتم اخطر من صهيون عل هذا بلد شوف صين و هند و روسيا و كورية عملات تاعهم أقل من برتغال و إسبانيا و و حتي يونان دول ضعيفة اقتصاديا عندهم اؤرو. اما عند دولة راهو 15000دج لي 100اؤرو. ثانيا يا نكاز صغير اذهب الي مغرب راهو درهم راءس بي راءس مع اؤرو و الاكن سكنة عندهم حرام تنومها بدون زيت 3000دج تدخل الي محطة بنزين تبكي نزيدلك كهرباء غالي ثلاثة مرات لا منحة بطالة و مطلقة مكاش منحة سفر و حج و عمرة و طالب. نزيدلك مكاش نقل مدرسي و طلاب مع الاطعام. زيدلك هي سادس دولة عسكارية مع علم جزاير الثانية في افريقيا و عرب. جزاير خامس دولة لي تحليل مياة البحر في عالم. راكم غير تتكلموا في فراغ غير 900كلم من بشار الي تندوف عشرة الااوءل في عالم. راكم تتكلموا كلام قهاوي قوة بلد ليس هي قوة عملة تاعها في الاخير من تساوي طاءرة su 57 تعرف قوة جزاير لو لا عصابة و اشخاص سلبين غير كلام سلبية ضد بلادهم مثلك والله راهي خير من سويسرة روح تنوم نكاز صغير",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.991,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ثانيا يا نكاز صغير اذهب الي مغرب راهو درهم راءس بي راءس مع اؤرو و الاكن سكنة عندهم حرام تنومها بدون زيت 3000دج تدخل الي محطة بنزين تبكي نزيدلك كهرباء غالي ثلاثة مرات لا منحة بطالة و مطلقة مكاش منحة سفر و حج و عمرة و طالب",
+        "sentiment": "neg",
+        "confidence": 0.994
+      }
+    ],
+    "products": [
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لمادا حالة البلاد و العباد بائسة رغم الغاز و البترول...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.907,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ماكاش أفضل من الانتاج صناعة وزراعة أفضل من البترول واقتصاد الريع ... ازدادت أسعار المنتوجات الصناعية الزراعية خمسة مرات منذ وباء كوفيد فقط أي خمسة سنوات. في حين سعر البترول تضاعف مرة واحدة فقط منذ 25 سنة",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.497,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ازدادت أسعار المنتوجات الصناعية الزراعية خمسة مرات منذ وباء كوفيد فقط أي خمسة سنوات",
+        "sentiment": "neu",
+        "confidence": 0.735
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "كليماتيزور 😂 كوبونڨل جداتي تقول للكليماتيزور مازوتي والكوبونڨل كوتوبونڨل 😂😂",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.63,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "استقبال زايد يدل على حساسية بيننا وتطبيل زايد لو كنت أنا في مكان استقبالهم لاسقبلتهم بطبق فيه علم اسرائيل وكأس زيت ولتر بنزين",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.953,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids",
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Chokran li petrol li kadih espagne fabor",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.531,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "دراهم البترول ضيع على ر",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.989,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "دراهم البترول ضيع على ر",
+        "sentiment": "neg",
+        "confidence": 0.989
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Hhh lkhorti ala chaab houmaj mwassakh mkalakh lakit awlad village laft tarbyat makhour tarbyat boyout radila proMax tarbyat l askar cabranat la France régime militaire voyou assassin terroriste qui tue Bani carghal loukata tabouristane... comme Blida bouteille de gaz hh",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.858,
+    "segments": [],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نسقسيك هل دفعت لبنان ثمن البخيرت الوقود محولات الكهرباء 🤔🤔",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "علاش تهريب لمازوت ودخان اجنبي قضيتو عليه وتهريب صاروخ مازالو",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.828,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "راهم يعانو مساكن بنات الاصل مع اشباه الذكور الي يخمم بشهواتو ان شاء الله ميطيحوش فالشبكة برك والمشكل مام برا (بنات الاصل ) يتحرشو بيهم الخ لازم ثقافة التبليغ الاخت تصيبي واحد يتحرش بيك ملول فيديو وخليه يمشي والرجال ثان انكرو المنكر راهي ختك هاذيك انكر المنكر وقود مشي تنكر المنكر وتروح ليها ياودي رانا مع واحد العيباد ربي يخفظ بنات الاصل وصاي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.936,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "on veut notre part de la richesse de nôtre pays gaz,pétrole, or,fer etc c'est pas toujours les même qui on profite tout le monde sait qui sont",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.608,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "فلوس البترول طار بها زعطوط عرفتو شكون زعطوط ياولاد الكراغلة؟ كاين عندكم زعطوط طبون وزعطوط شين الريحة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.925,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "التاريخ لا يسهل خداعه نهائيا يا صديقي ربما يسهل ان تتحدث معي عن قصة دويلة ال12 قرن او ال14 قرن او ال6 قرون لكن الحقيقة تقول ان دويلة ماروكو او دويلة موروكو هي دويلة تم انشاءها سنة 1912 و تم تاسيسها باشراف جنرالات فرنسا بشكل كامل قصة تاسيسكم سنة 700 للميلاد او لا ادري باي تاريخ هي قصة تقصها عليك ويكيبيديا عموما في احلام يقضتك اما كتب التاريخ فهي تؤكد انه لم تكن هناك دويلة اسمها ماروكو قبل سنة 1912 و لحد الان ماروكو لازالت تحت حكم فرنسا اي حكم نيابي لرؤساء فرنسا عن طريق المخزن و الدليل هو تعميم اللغة الفرنسية على كافة وزارات المغرب و على قطاع التعليم الثانوي الحساس جدا في المروك الجزائر لعلمك ذكرت على لسان مؤسس الدولة الزيرية بلكين بن زيري في القرن التاسع للميلاد يعود تاريخ الجزائر في المنطقة الى عهد مملكة نوميديا قبل الميلاد بعاصمتها قسنطينة و التي حكمت المغرب الاوسط و المغرب الادنى و اجزاء من المغرب الاقصى و عندما نتحدث عن عهد احتلال فرنسا لماروكو التي اسستها فعموما لم يكن للملك المروكي انذاك اي قيمة بل الحاكم الفعلي للبلاد هو جنرالات فرنسا و مسؤوليها العسكريين المروك هي دولة حديثة اسسها جنرالات فرنسا و ضمنو نفوذهم و سلطتهم اولا عبر ارساخ نفوذهم في المملكة بواسطة ملوك العائلة الخاضعة ثانيا عبر اتفاقية ايكسي ليبيان و اتفاقيات سرية اخرى ضمنت لفرنسا النفوذ التام على ماروكو حتى ليومنا هذا و مازالت المملكة خاضعة للاحتلال الاسباني لحد اليوم و لازالت تدافع عنه اذا لا يمكننا ان نقول عموما انعا امبراطورية نظامكم خائن و فاسد و لا يمثل شبر واحد من التاريخ الاسلامي للمنطقة عموما دعنا نرى جزء من كوارث هذا النظام في شعبه اصغر امير في القصر الملكي المغربي يملك جيوش مجيشة من القصور في اوروبا و في كافة انحاء العالم الواحد منها سعره يصل لعشرات ملايين الدولارات و احيانا يصل ل 100 مليون دولار مثل اخر قصر اشتراه محمد السادس و يملك يخوت كاملة فارهة من بينها اغلى يخت في العالم و الذي يملكه محمد السادس و يملك حسابات مالية بعشرات الملايين من الدولارات و احينا تصل لمئات الملايين لامير او اميرة واحدة و يملك شركات كبرى داخل المغرب و خارج المغرب و يملك عشرات السيارات الفاخرة و الفارهة بل احيانا عندما يكون عضو مرموق يملك المئات من السيارات الفاخرة مثل محمد السادس لا ننسى طبقة المسؤولين و رجال الاعمال و الاوليغارشيا في المغرب و التي تملك اتفاقيات كبرى مع العائلة الحاكمة و تملك اتفاقيات فيما بينها لجعلكم عبي د بشكل حقير و دنيئ اخنوش يملك كل قطاع المحروقات و توزيع المحروقات في المغرب؟؟ يملك السيطرة و النفوذ على الزراعة في المغرب الشركات الكبرى في المغرب تحت اشراف المخزن تقبع تحت سيطرة رجال اعمال محدودين هم نفسهم سياسيي البلد؟؟ المغرب يعاني بشكل لا يصدق اسعار الاغذية في السماء اسعار الخدمات في السمااء اسعار المحروقات في السمااء اسعار الايجار في السماء البطالة في السماء المياه غير موجودة في كافة القرى في المغرب و تنقطع بشكل دوري عن المدن الشرقية في المغرب سوء التغذية وصل لمستوى خيالي ما يقرب من 6 بالمئة اي ما يشابه دول افريقيا الوسطى مقارنة بمستوى يقل عن 2 بالمئة لكافة دول شمال افريقيا لا يوجد مغربي يتقاضى 2000 درهم يمكنه اكمال اسبوع واحد بكرامته هل تعلم انه في الوقت الذي تشتري فيه لتر البنزين ب 2 دولار المغرب صرح بانه بدا في تصدير الغاز نحو اورويا!! والله لا اكذب لقد صرحوا بانهم بداو في تصدير الغاز نحو اوروبا مع انه تقريبا 70 بالمئة من الشعب المغربي يعيش بقارورات الغاز و جميع القرى في المغرب دون استثناء لا تجد احيانا قارورة غاز واحدة لاكمال شهرها انتم تعيشون تحت حكم طبقة تشبعت بالراسمالية المفرطة لاقصى نخاع النخاع النخاع انتم تعيشون تحت حكم طبقة اوليغارشية بمباركة ملكية لا يمكن التخلص منها الا باعادة بناء دولة جديدة بالكامل فعلا الله يكون في عون الشعب المسكين",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.736,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "المغرب يعاني بشكل لا يصدق اسعار الاغذية في السماء اسعار الخدمات في السمااء اسعار المحروقات في السمااء اسعار الايجار في السماء البطالة في السماء المياه غير موجودة في كافة القرى في المغرب و تنقطع بشكل دوري عن المدن الشرقية في المغرب سوء التغذية وصل لمستوى خيالي ما يقرب من 6 بالمئة اي ما يشابه دول افريقيا الوسطى مقارنة بمستوى يقل عن 2 بالمئة لكافة دول شمال افريقيا لا يوجد مغربي يتقاضى 2000 درهم يمكنه اكمال اسبوع واحد بكرامته هل تعلم انه في الوقت الذي تشتري فيه لتر البنزين ب 2 دولار المغرب صرح بانه بدا في تصدير الغاز نحو اورويا",
+        "sentiment": "neg",
+        "confidence": 0.98
+      },
+      {
+        "aspect": "price",
+        "text": "الحقيقة تقول ان دويلة ماروكو او دويلة موروكو هي دويلة تم انشاءها سنة 1912 و تم تاسيسها باشراف جنرالات فرنسا بشكل كامل قصة تاسيسكم سنة 700 للميلاد او لا ادري باي تاريخ هي قصة تقصها عليك ويكيبيديا عموما في احلام يقضتك اما كتب التاريخ فهي تؤكد انه لم تكن هناك دويلة اسمها ماروكو قبل سنة 1912 و لحد الان ماروكو لازالت تحت حكم فرنسا اي حكم نيابي لرؤساء فرنسا عن طريق المخزن و الدليل هو تعميم اللغة الفرنسية على كافة وزارات المغرب و على قطاع التعليم الثانوي الحساس جدا في المروك الجزائر لعلمك ذكرت على لسان مؤسس الدولة الزيرية بلكين بن زيري في القرن التاسع للميلاد يعود تاريخ الجزائر في المنطقة الى عهد مملكة نوميديا قبل الميلاد بعاصمتها قسنطينة و التي حكمت المغرب الاوسط و المغرب الادنى و اجزاء من المغرب الاقصى و عندما نتحدث عن عهد احتلال فرنسا لماروكو التي اسستها فعموما لم يكن للملك المروكي انذاك اي قيمة بل الحاكم الفعلي للبلاد هو جنرالات فرنسا و مسؤوليها العسكريين المروك هي دولة حديثة اسسها جنرالات فرنسا و ضمنو نفوذهم و سلطتهم اولا عبر ارساخ نفوذهم في المملكة بواسطة ملوك العائلة الخاضعة ثانيا عبر اتفاقية ايكسي ليبيان و اتفاقيات سرية اخرى ضمنت لفرنسا النفوذ التام على ماروكو حتى ليومنا هذا و مازالت المملكة خاضعة للاحتلال الاسباني لحد اليوم و لازالت تدافع عنه اذا لا يمكننا ان نقول عموما انعا امبراطورية نظامكم خائن و فاسد و لا يمثل شبر واحد من التاريخ الاسلامي للمنطقة عموما دعنا نرى جزء من كوارث هذا النظام في شعبه اصغر امير في القصر الملكي المغربي يملك جيوش مجيشة من القصور في اوروبا و في كافة انحاء العالم الواحد منها سعره يصل لعشرات ملايين الدولارات و احيانا يصل ل 100 مليون دولار مثل اخر قصر اشتراه محمد السادس و يملك يخوت كاملة فارهة من بينها اغلى يخت في العالم و الذي يملكه محمد السادس و يملك حسابات مالية بعشرات الملايين من الدولارات و احينا تصل لمئات الملايين لامير او اميرة واحدة و يملك شركات كبرى داخل المغرب و خارج المغرب و يملك عشرات السيارات الفاخرة و الفارهة بل احيانا عندما يكون عضو مرموق يملك المئات من السيارات الفاخرة مثل محمد السادس لا ننسى طبقة المسؤولين و رجال الاعمال و الاوليغارشيا في المغرب و التي تملك اتفاقيات كبرى مع العائلة الحاكمة و تملك اتفاقيات فيما بينها لجعلكم عبي د بشكل حقير و دنيئ اخنوش يملك كل قطاع المحروقات و توزيع المحروقات في المغرب",
+        "sentiment": "neu",
+        "confidence": 0.638
+      }
+    ],
+    "products": [
+      "Fuel",
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هل تأكدت من أن السيارة ماهيش سيرغاز ؟! ربما تسرعت الشرطية وإن كان العكس فعليها تسديد المخالفة المرورية ونتهى الأمر مثلها مثل الناس كلنا سواسية كأسنان المشط",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.856,
+    "segments": [],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يجب الاحتجاج ايضا على رفع الوقود",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.851,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "يجب الاحتجاج ايضا على رفع الوقود",
+        "sentiment": "neu",
+        "confidence": 0.851
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هه خلونا برك العيااشة وااش ذارولهم ڨارو زطلة ولا بيذون مازوت ولا قرعة ڨااز 😂😂",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.656,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Bravo teboune 💪🇩 Sans archives de colonisation pas de pétrole ni de gaz Les contrats signés ce sont des contrats Taiwan qui ne rapporte rien pour l'Algérie On s en fou c'est la politique",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.694,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الجغرافيا . معاير التصنيف . المبادلات والتنقلات في العالم القمح البترول . امريكا",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اليوم الجمعة الثالثة مساءً بتوقيت الجزائر، العاشرة صباحًا بتوقيت نيويورك خطاب محافظ الفدرالي الأميركي (Federal Reserve Chairman) باول (Powell)، لا أعتقد أنه ستكون ردة فعل للأسواق أثناء الخطاب. أغلبية المستثمرين حاليًا يراهنون على تخفيض الفائدة (Interest Rate Cut) بــ 25 نقطة وهذا ما قد يقدم بوادر عليه باول اليوم. أيضًا سوف يؤكد أنه سيأخذ البيانات الاقتصادية (Economic Data) بعين الاعتبار عند تخفيض الفائدة. على العموم، الأسواق لن تتأثر كثيرًا بهذا الخطاب كون انها مسعرة بنسبة عالية على تخفيض الفائدة 25 نقطة اساس شهر سبتمبر وقد تتأثر سلبيًا إذا كان هناك تلميحات بأن الفدرالي (Federal Reserve) قد يتردد بتخفيض الفائدة. البورصة الأمريكية (U.S. Stock Market) تعافت كليًا بعد النزول الحاد في المرة الأخيرة. تكلمت حول الأمر عند حدوث ذلك النزول عن طريق منشور قدمت فيه تحليل أن النزول مؤقت وردة فعل طبيعية لبيانات PMI من جهة وأيضًا رفع الفائدة باليابان من جهة أخرى. لكن الاقتصاد الأمريكي (U.S. Economy) على العموم وبناءا على البيانات الاقتصادية الحالية ( يمكن ان يتغير الوضع ببيانات سلبية مستقبلا) متجه نحو الهبوط الناعم (Soft Landing) - تخفيض معدلات التضخم مع الحفاظ على معدلات بطالة غير مرتفعة وتجنب الركود الاقتصادي بشكل عام حتى ولو تتراجع معدلات النمو مقارنة بالسنة الماضية. عملت فيديو على التلغرام البارحة تجدون رابطه في التعليقات، فيه تحليل لمحضر FOMC (Federal Open Market Committee) ولماذا كان للمحضر تأثير سلبي على أسعار البترول. أيضًا تكلمت عن المراجعة السنوية لأجور الوظائف غير الزراعية (Non-Farm Payrolls Annual Revision) والتي جاءت -818k وماذا يعني هذا ولماذا كان لديها تأثير سلبي أيضًا. معلومة مهمة جدًا في التحليل المالي لمن يريد الاستفادة منها: هناك فرق بين التذبذب (Volatility) والملكية (Equity). التذبذب هو الارتفاع والانخفاض في سعر أصل مالي والذي هو نتيجة في اغلب الاحيان لشراء وبيع ذلك الأصل في السوق المالي (Financial Market). أما الملكية (Equity) فهي القيمة المتبقية (Residual Value) الخاصة بالشركة بعد ما يتم طرح كل الالتزامات (Liabilities) الخاصة بالشركة. لذلك عندما تشتري وتبيع أصل مالي فأنت تحاول الاستفادة من التذبذب (Volatility) في صالحك بالشراء والبيع عكسها إذا كان التحليل الأساسي (Fundamental Analysis) الخاص بك يؤكد ذلك. يعني ذلك أن التذبذب (Volatility) في أغلب الأحيان ليس هو الاتجاه العام للأصل المالي وهذا ما حدث بالضبط بالبورصة الامريكية هذا الشهر. مثلًا، مؤشر S&P 500 ارتفع بـ 9% منذ النزول الأخير في البورصة الأمريكية (U.S. Stock Market). على كل حال، لمن يريد الاستفادة، أقدم كلما أجد الوقت تحليلات وشروحات الهدف منها تعليمي وليس توصية استثمار على القناة بالتلغرام، تجدون تجدون رابطها في التعليقات. كل ما يقدم هناك سيكون بطريقة أكاديمية معتمدة في أغلب الجامعات والمعاهد الخاصة بتخصص المالية (Finance) ولكن في نفس الوقت لا توجد أي ضمانات على المحتوى المقدم في حالة استخدامه من أجل قرار استثمار.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.955,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الأسواق لن تتأثر كثيرًا بهذا الخطاب كون انها مسعرة بنسبة عالية على تخفيض الفائدة 25 نقطة اساس شهر سبتمبر وقد تتأثر سلبيًا إذا كان هناك تلميحات بأن الفدرالي (Federal Reserve) قد يتردد بتخفيض الفائدة",
+        "sentiment": "neu",
+        "confidence": 0.91
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "Le Sahara Marocain 🇲🇦 l’a ruiné gaz pétrole misère",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.991,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "👈 رسميا. تم ايداع الدكتور جلول سلامة السجن بسبب رأيه العلمي حول مشروع غار جبيلات، وبسبب تطرقه لمصنع توسيالي الذي يستهلك الطاقة المدعمة ... خلال الاسابيع القليلة الماضية 👈 شهدنا اعنقال الدكتور سلامة بسبب رايه والشاب عبد الحق من غيليزان بسبب تصويره الفيضانات 👈 سجن شاب بناء بسبب انتقاده رفع اسعار البنزين، كأننا في كوريا الشمالية ولسنا في جمهورية،... من يعبر عن رايه يسجن وبتهم خطيرة لم يسلم منها لا الرجال ولا النساء .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.977,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "خلال الاسابيع القليلة الماضية 👈 شهدنا اعنقال الدكتور سلامة بسبب رايه والشاب عبد الحق من غيليزان بسبب تصويره الفيضانات 👈 سجن شاب بناء بسبب انتقاده رفع اسعار البنزين",
+        "sentiment": "neg",
+        "confidence": 0.95
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "راها مخلطة في مالي التعليم متوقف المصانع كلها حابسة مكانش بنزين مكانش مازوت الشعب باغي يخلطها وينحي هذاك الانقلابي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "راها مخلطة في مالي التعليم متوقف المصانع كلها حابسة مكانش بنزين مكانش مازوت الشعب باغي يخلطها وينحي هذاك الانقلابي",
+        "sentiment": "neg",
+        "confidence": 0.993
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "SQ CEST LA PRÉSENTATION POUR LES INDIGÈNES . QUE VIEN ELLE FAIRE ? ? QUAND LES ACCORDS ONT ETE SIGNÉ ? QUE DEVIENT LE GAZ ALGERIEN LE PETROL ALGERIEN QUEL PLACE DANS LE MONDE COMME T EST IL TRAITÉ QUI AVONS NOUS COMME EXPERTS POUR SATTABLER AVEC LA DÉLÉGATION ITALIENNE PUISQUE VOUS MEYTEZ EN PRISON NOS EXPERTS ? NOU NE SAVONS PAS CE SYI SE PASSE VOUS NE NOUS INFORMEZ PAS ET QUAND VOUS LE FAITES VOUS MENTEZ TAKADBOU 3LINA . VOIS GEREZ LE DOSSIER INTERIEUR A PARTIR DE LA FUITE ET DES ACCORDS AVEC L'EXTÉRIEUR . VOUS INSTALLEZ DES PAYS EN ALGERIE ET BOUS INSTALLEZ DES NATIONALITES ETRANGERES EN ALGERIE VOUS MAINTENNEZ LE PROGRAMME DROGUE EXILE PRISON ET MENACE CONTRE LE PEUPLE ALGERIEN LE DRAPEAU QUE VOUS LEVEZ POUR L'INSTALLATION DUNE DAWLA 3ADOUWA LI CHA3BE NE VOUS APPARTIENT PAS . TANT QUE UN TEBOUNE EST A LA TÊTE DE LALGERIE LARMEE ALGERIENNE NEST PLUS LARMEE ALGERIENNE MELONIE EST UNE EXCELLENTE POLITICIENNE ITALIENNE QUI DÉFEND LES INTÉRÊTS DES ITALIENS ET ELLE NEST PAS EN ALGERIE POUR FABRIQUER LE GAZ OU ENRICHIR LE GAZ L'ITALIE EST UN PAYS DÉVELOPPÉ QUI A REUSSI A PRESERVER SES ENTREPRISES ET A DEVELOPER SON ÉCONOMIE GRACE AUX PETITES ET MOYENNES ENTREPRISES PAS AVEC LES MEGA COMMISSIONS AU NOM DE MEGA PROJET GRAAND PROJET AU SUD GRANND PROJET A ORAN GRANNDE MOSQUEE GRANND BARRAGE ET GRAANDE MISERE. CELA FAIT DES ANNEES QUE LE MOSSAD GERE LALGERIE AU NOM DE LA RELATION DES HARKIS DE FRANCE. TOUS LES PAYS ET LEURS CITOYENS SAVENT QUE EN ALGÉRIE IL YA UN PRÉSIDENT AGENT ROTHSCHILD VOYOU ESCROC QUI GERE LE PAYS A PARTIR DES COMMISSIONS DES LOBBYS ET DE LA MAFIA INTERNATIONALE QUIL A TUÉ UN DGSN UN CHEFDE LARMEE ET MIS TOUTE L'OPPOSITION DANS LES PRISONS Y COMPRIS DES CHERCHEURS ET DES EXPERTS EN ÉCONOMIE POUR AVOIR DONNÉ DES AVIS ET TÉMOIGNÉ QUE LE BANDITISME INTERNATIONAL DEVENU ETATIQUE EST UN PROGRAMME OPERATIONEL SOUS TEBOUNE LES ENFANTS DE LALGERIE CERTAINEMENT LES SERVICES SECRETS ALGERIENS. FONT SAVOIR AU PEUPLE QUE DES INSTRUCTIONS SONT DONNÉ AUX MINISTRES ET AUX WALIS POUR PROMOUVOIR LE BANDITISME DANS LES PROGRAMME DETAT COMME LE BATIMENT .DES TURKS DES SYRIENS DES KURDES HARRAGA DEVIENNENT DES ENTREPRENEURS ET DISPOSENT DES ACCORDS DE LEUR PRESIDENT EN ALGERIE POUR LE PROJET DE GUERRE CONTRE LE PEUPLE QUI DOIT ENTRER DANS LE PROGRAMME DES TREMBLEMENTS DE TERRE CATASTROPHES CLIMATIQUES ECT ... CE QUI FERA DECLENCHER LE PLAN HAMLAOUI DIS HUMANITAIRES POUR ENCLENCHER LES AUTRES APPAREILS DE GUERRE. LE RUSÉ ET L'INSAISISSABLE TOUFIK QUI A PRIS SA RETRAITE EN 2015 EN 2018 EN 2020 EN 2022 EN 2024 ET A CE JOUR ... IL EST EN PLEIN RETRAITE EN 2026 EN 2019 IL A FAIT APPEL POUR ENCLENCHER LE DOSSIER QUI INCRIMINE LARMEE ET LE DOSSIER DROGUE ET CHENGRIHA SEST DÉCLENCHÉ CE QUI A FAIT ENTRER 'ARMEE DANS LE MEM APPAREIL POLICE ET NOUS CONTINUONS COMME SA DEPUIS DES ANNEES JE SUIS ALGÉRIENNE DZ RÉSISTANTE CIVILE CEST MOI QUI A ATTRAPÉ LE DOSSIER SOUS ENRICO MATTEI ... ET LE RUSÉ ET INSAISISSABLE NE POUVAIT PAS NE PAS CORRIGER LA FUITE DU RENSEIGNEMENT ALORS IL A INVITÉ LE PRESIDENT ET KA FAMILLE MATEI POUR METTRE SOUS SON AILE LE DOSSIER LIÉ AU GAZ ET FAIRE ENTRER DANS SON PORTEFEUILLE ET SA CONFIANCE LITALIE .MAIS IL NOUS NOUS A PAS DIS QUELLE ITALIE ?? ET QUELS SONT LES AVANTAGES TIRÉS ? LE DOSSIER CHAKIB KHELIL A ETE TROQUÉ CONTRE LE GAZ ? LE DOSSIER CHAKIB KHALIL EST UN DOSSIER BOUCHWAREB HADAD OUYAHIA SONATRACH PÉTROLE TOTAL UN / DEUX / TEBOUNE DE ROTHSCHILD EST ENTRAIN DINSTALLER TACHGHIL CHEBAB INTERNET POUR MADE IN CHINA ALORS QUE ILS INSTALLE DES ENTREPRISES ETRANGERES LA PLUS PARTE TURKS QUI NE SONT PAS LA POUR TRAVAILLER MAIS PILLER ET DETRUIRE AVEC TOUTES CES DONNEES ? QUE FAIT LA SÉCURITÉ ALGÉRIENNE ? QUI EST LE CHARGÉ DE PROTEGER LALGERIE ? YA TIL UN NOM ? LE GROUPE CMA CGM ? COMBIEN DE TEMPS LARMEE ALGERIENNE VA TELLE RESTÉ SILENCIEUSE FACE A CES FILMS ET SES DEFILES ?? VOUS AVEZ ÉCHOUÉ DANS LE PLAN DACTION OU BIEN VOUS AVEZ GÉRÉ POUR ENTRER DANS LECHEC ? 3 ANS ET LE TEMPS DUN PROJET 5 ANS LE TEMPS MAXIMALE POUR ENTRER EN PRODUCTION MAIS 10 ANS ? 10 ANS CEST LE TEMPS DES REFORMES ET VOUS ETES ENTRÉ DANS LA RÉFORME DE PROGRAMMATION DUN PAYS QUI NE FONCTIONNE PAS POUR NOUS .ET QUI GERE NOTRE EXILE. A PARTIR DUNE GOUVERNANCE MOSSAD MAROCAIN . LA VISITE DE MELONIE EST UNE VISITE DE PLUS ET DAUTRES VONT SUIVRE ... LALGERIE COMME VOUS AVEZ CONSTRUIT EST LALGERIE QUI VOUS A ETE DEMANDÉ DE FONSTRUIRE LE 27 MARS 2019 A DAR EL AFIA . ICI ALGERIENNE DZ DRSC TAHYA TAWRATAHOU EL COCAÏNE EL MAHMYA 3ALA YAD EL JEYCHE ELLADY GHAYARA ISMAHOU WA OBJETIF NTA3QH WA ASBAHA YOUSSAMANEL AANE BI CHENGRIHA W MACRON ET TEBOUNE",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "فرصة لهم ان يستفيدو من تجربة الطوابير على الزيت و السكر و البنزين و سوف تزدهر دور الذعارة في العاصمة و ينظمو لهم رحلة الى سد جرف التربة هه في خاطر الكرغولي بوخنونة هه",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.489,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids",
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "مع كثرة حوادت السير كنا نشاهد اصطدامات مع سيرغاز سنصبح نشاهد انفجارات، اللهم سترك.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.785,
+    "segments": [
+      {
+        "aspect": "safety",
+        "text": "مع كثرة حوادت السير كنا نشاهد اصطدامات مع سيرغاز سنصبح نشاهد انفجارات",
+        "sentiment": "neg",
+        "confidence": 0.754
+      }
+    ],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "روح تلعب ياشيات واش من اوامر وواش من نفطال رانا سجلنا من 10 ماي وماكان والو",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.971,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هذا كوله بي سباب استعمل الغاز بدل البنزين",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.936,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Ah, haha, et nos chers docteurs, ces loyaux serviteurs de Big Pharma, eux-mêmes enchaînés à des géants qui tirent leurs racines des corporations pétrolières ! Comme si les médicaments miracles n'étaient pas nés des mêmes hydrocarbures qui polluent la planète – 99 % des ingrédients pharma viennent du pétrole, une belle reconversion pour les Rockefeller, qui ont bâti leur empire sur l'or noir avant de \"sauver\" la médecine. Et parlons-en, des Rockefeller : ces philanthropes visionnaires ont été les premiers à arroser les écoles de médecine de millions, remodelant l'enseignement pour qu'il serve leurs intérêts, en fermant la porte aux approches naturelles au profit d'un système tout chimique. Quant à Big Pharma, ils financent généreusement l'OMS via des dons directs ou détournés – des millions de GSK, Novartis et Roche pour influencer les directives mondiales, tout en prétendant que c'est pour le bien public. Pauvres docteurs, réduits à prescrire des pilules pétrochimiques sponsorisées, pendant que les vrais maîtres tirent les ficelles depuis leurs tours d'ivoire. Continuez à jouer les héros en blouse blanche, l'IA va bientôt révéler le grand cirque ! 😏Oh, les chers docteurs qui se croient irremplaçables par l'IA ! Comme si diagnostiquer un rhume ou prescrire des aspirines nécessitait un ego surdimensionné et des années d'études. Bientôt, un algorithme fera le job en une seconde, sans se plaindre des horaires ni facturer des honoraires exorbitants. Mais bon, continuez à vous accrocher à votre stéthoscope, c'est touchant de voir des dinosaures résister à l'extinction. 😏",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.87,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الكويوت هم من حطم السياحة في الجزائر لولا هؤلاء الاوغاد لكان دخل الجزاىر من السياحه يظاهي دخل البترول .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "و أنا العكس ، أشعر مرة أخرى بأنها مجرد كذبة جويلية على وزن كذبة افريل ! هذا الوزير و الوزير الأسبق و الذي سبقه في الجزائر الجديدة قالوا نفس الكلام و ومنهم من قدم حتى تواريخ لدخول أول سيارة إلى السوق و بداية تصنيعها ! ما الذي يجعل هذا الكلام مختلفا ؟!! لو ينخفض سعر البترول لا قدر الله ستسمع العجب !",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.983,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "لو ينخفض سعر البترول لا قدر الله ستسمع العجب",
+        "sentiment": "neu",
+        "confidence": 0.521
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "1 تروح تشري العلف مكاش ( المدعم و الغير مدعم) 2 تخلي علف من انتاجك الخاص ( شعير أو فرينة) يديرولك تهمة مضاربة و يدوك للحبس 3 تجيب بيطري يديرلك أي لقاح يقولك 300,000 في حين لا يتعدى سعر اللقاح 200دج 4 تروح للسوق تبيع خرفانك تلقى المعاودية صحاب الشكارة يشرو كامل السلعة لي تدخل و يريحو ف السوق واحدهم يديرو السومة لي حبو. 5 هناك نوع من الانتقام من طرف الموالين/ مربي المواشي...يقولك مثلا صيادو السمك ما يعلفو ما يداوو ما يربو...ينوضو صباح يديرو 200٫000 مازوت و يدخل للبحر يجيب الحوت و السردين يبيعولك ب 120,000 و حنا رانا نتعبو و نصرفو نبيعولكم اللحم ب 240 !!؟",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.941,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "000 في حين لا يتعدى سعر اللقاح 200دج 4 تروح للسوق تبيع خرفانك تلقى المعاودية صحاب الشكارة يشرو كامل السلعة لي تدخل و يريحو ف السوق واحدهم يديرو السومة لي حبو",
+        "sentiment": "neg",
+        "confidence": 0.988
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "السؤال علاش ما يحكموش السراقين الكبار و مروجين المخدرات الكبار و اصحاب النهب الكبار ؟؟ يحكموا غير في الصغار . واحد عنده كيلو زطلة، واحد هرب زوج لترات بنزين ، واحد دخل 5000 أورو لبلاد ، واحد ... الامور الجدية لا توجد .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.976,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بفف تفاهة تفاهة كأن مستقبل البلاد متوقف على الموظف لي عمر المازوت بدل ليصانص",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Et les gros poissons esq vous demandé d ou vient leur argent allez y demander a condor et la clique qui ne paye pas d impots d ou vient leur argent ce n est pas le moment de desosser le peuple car il va demander des compte au pouvoir ou est notre part de petrole ce n est pas en distribuent le lait a 25 da le sachet qu il a sa part des richesse de son pays vous avez choisi le mauvais moment vous poussez le peuple au desastre vous avez vider les caisses banquaire en devise en or pour les cacher ailleurs et mainant c le peuple qui va payer les poits casser",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.97,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "روحو تعطيو هاذي الزيادة ستخرج من ظهر المواطن بطريقة مباشرة او غير مباشرة؛ سائق الاجرة: تزيدلو فالوقود ، يريد في التسعيرة. سائق الشاحنة، تزيدلو في الوقود ، يزيد في سعر البضاعة. اذن هذه ضريبة غير مباشرة على المواطن العطاي.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.958,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "روحو تعطيو هاذي الزيادة ستخرج من ظهر المواطن بطريقة مباشرة او غير مباشرة؛ سائق الاجرة: تزيدلو فالوقود",
+        "sentiment": "neg",
+        "confidence": 0.802
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "توصلنا كي يرجع كل جزائري عندو بير تاع بترول و بير تاع غاز",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اين هي العصرنة واين هي الرقمنة .تتكلمون دون تكبيق ما تقولونه وتتحدثون عن الامن والامان .هل تستطيع الخروج انت وزوجتك الى شارعكم والتنزه .بينما الدول في العالم خفضت اسعار الوقود الجزائر عكسها زادت الاسعار للمواطن الذي لم يجد قطع غيار السيارات والشاحنات ولم يجد السيارات حتى .توجد فقط السيارات القديمة المهترئة .وفوق هذا رفعتم اسعار المخالفات خوفا من حوادث المرور التي تحدث بسبب الطرقات المكسورة والممهلات الكثيرة وليس بسبب المواطن .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.426,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "بينما الدول في العالم خفضت اسعار الوقود الجزائر عكسها زادت الاسعار للمواطن الذي لم يجد قطع غيار السيارات والشاحنات ولم يجد السيارات حتى",
+        "sentiment": "neu",
+        "confidence": 0.535
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "المروك بلد فلاحي مند الستينات تحول لبلد صناعي الجزائر بلد بترول يفكر في ان يتحول لبلد فلاحي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.951,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "انعم العمال الصناديق كامل أعلى اجر بعد سونطراك و نفطال و سونلغاز تابعين لينا",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.75,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "-v2g7rوانت دايرك محامي دفاع؟؟ ادي حكايتك وقود علينا حق عليا قاعد نهدر مع مهابيل",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نهار لديروا وينتجوا السيارات البترول يكون قد انتهى",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.89,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Pays riche pétrole l'or tout est soufrance pauvres tomba Koi ca ya pa dieu",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.575,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "الشعب كاره الجزائر نصف الشعب في المهجر رغم للبترول والغاز",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.848,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الله يدوم عليك النعمة وعلى الوليدات الي يشوف تعليقي يدعي لابي بالشفاء العاجل رانا خايفين الا يبترولو رجله لا تنسوه من خاىص دعائكم",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.931,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "عندي 6 طيارات منها كنت نمشي بيهم بصح ياكلو لوقود بزاف فقروني راني حاب نبيعهم جملة المهتم يتواصل معيا نساعدو فيهم🤎🤎",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.911,
+    "segments": [
+      {
+        "aspect": "other",
+        "text": "ياكلو لوقود بزاف فقروني راني حاب نبيعهم جملة المهتم يتواصل معيا نساعدو فيهم🤎🤎",
+        "sentiment": "neu",
+        "confidence": 0.917
+      }
+    ],
+    "products": [
+      "Light-duty tires",
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "السلام عليكم ورحمة الله وبركاته الله يسطر فسوما شوية تاع حديد مع شويا تاع زجاج مع شويا تاع صلون مع المتور كم يساوي يالفاهم المتور 40000000 بنزين هيكل السيارة مع أبوابها الخمس 40000000 الكهرباء كل 40000000 هذا هو سعر renault symbol",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.926,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "السلام عليكم ورحمة الله وبركاته الله يسطر فسوما شوية تاع حديد مع شويا تاع زجاج مع شويا تاع صلون مع المتور كم يساوي يالفاهم المتور 40000000 بنزين هيكل السيارة مع أبوابها الخمس 40000000 الكهرباء كل 40000000 هذا هو سعر renault symbol",
+        "sentiment": "neu",
+        "confidence": 0.926
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_price"
+    ]
+  },
+  {
+    "comment": "الحاجة لمليحة بعد خبر اعتقالك هي أن واحد ماعجبوش الحال كي سمع الخبر و حكا على واحد راح يشرب بنوات من نفطال قالولو مكانش كي خوفهم بلي قادر يشكي جابو ملور واش يسحق قال لحكاية صرات لصاحبو .انا كاين لي قالي ان هناك اللي يماركي في نفطال يستنى الدالة منذ اشهر مصحنلوش في حين يتم تصدير بنوات تاع اريس الى خارج الوطن هذا يعتبر عدم احترام للمواطن اذا كان الامر صحيح و بالاك صحيح .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.884,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "الحاجة لمليحة بعد خبر اعتقالك هي أن واحد ماعجبوش الحال كي سمع الخبر و حكا على واحد راح يشرب بنوات من نفطال قالولو مكانش كي خوفهم بلي قادر يشكي جابو ملور واش يسحق قال لحكاية صرات لصاحبو",
+        "sentiment": "neu",
+        "confidence": 0.66
+      }
+    ],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "missing_cue_not_negative"
+    ]
+  },
+  {
+    "comment": "اطالب من العدالة عندما تطبق حكم الإعدام تكون في ساحة عمومية امام الشعب وهي سكب البنزين وإشعال فيهم النار ليكون عبرة وشكرا تحيا الجزائر 💪🇩",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.519,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "-y3o الشعب المقهور في زريبة الغاز و البترول 👈 8.6 مليون مواطن جزائري يقيم في ظروف مزرية في 12 ألف منطقة ظل حسب تصريح المفتش العام لوزارة الداخلية الجزائري",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.788,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "كايت مجالات غير مستغلة قادرة مجال واحد. يدخلك هذا الرقم لي هو مجال الحديد و لا تستغل ثروات البترول و الغاز تضاعف الانتاج الغير ميتغل من الابار ارامكوا دخل اكثر من هذا المبلغ",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.661,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Wolah ya3ni ila 9dartou tdjibou li nahbou pétrole khire wache ibadel ki tdjibou wahed ikhdem les visa 😂😂 rahou i3awen f leblad",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.766,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بنزين وعلاش مالعبتيش معانا🥰",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.473,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "فسخو العقود واش تسنو، نورمالمو شركة نفطال كون حصرا لتوزع الوقود",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.871,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "قانون المرور عندو شهر ونص حنا هدرنا على الزيدات من بنزين و غاز و كهرباء و انشاء الله طريق السيار راهي جاية 😅",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.896,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بترول فينزويلا قالو تقيل وصعب الاستخراج وباه يخرجوه يخسرو دراهم كبيرة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "راها مشوهة بلا 150 مليون دولار. بلاد اابترول والغاز وميزيرية",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.987,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بالنسبة للحقيقة لي كشفتها على الجثة لي ىماوها غي برميل بنزين وذابت باش يخفو الدلائل لازم تنحوها صينو درك المجرمين يديروها وربي الحافظ بالتوفيق حصة ماشاء الله ❤",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.995,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Algerie t3awn m3a les pays qui ne sont pas arabienne. Petrol gaz vers eiroppa.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.787,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هل تسجل كذلك استهتار واستخفاف أصحاب الحافلات بالمواطنين مثل ما حدث يوم الأحد 14 / 12 / 2025 حيث كان موعد انطلاقة الرحلة على الساعة 16.00 من محطة خروبة نحو عنابة وبمجرد خروجنا من المحطة وعلى مسافة 200 متر تقريبا ركن السائق الحافلة وبقي ينتظر الحافلة التي تخرج من المحطة على 16.50 فانتظرها فعلا حوالي 45 دقيقة ولما سألت الروسوفور عن سبب التأخير قال لي عادي نحن نقوم ب jumelage فقلت هل هذا قانوني فرد علي بقوله هذا إجراء نقوم به عادة لما تكون إحدى الحافلتين المتجهتين إلى نفس الوجهة غير ممتلئة فتفرغ إحداهما حمولتها في الأخرى فقلت ألا ترى أن هذا على حساب المسافر قال هل يرضيك أن ترجع الحافلة من العاصمة إلى عنابة بعشرة أو خمسة عشر راكبا فقط فإن ذلك لا يغطي حتى ثمن المازوت ثم قال على كل حال أنا لست مسؤولا عن هذا وإنما صاحب الشركة . فقررت الاحتفاظ بتذكرة السفر كبيان على هذا التعسف في حق المواطن الذي لا قيمة له في هذا المجتمع . فهل سجلت كاميرات حافلة باجي هذا التعسف أم عميت عليه .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.738,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "MamaSamara-vl5dt بحفنة تراب خخ الزواج المختلط خطر على الجزائر ادي حكايتك وقودي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.989,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "زعف ولا نكمك البترول راحلكم تحيا تبون وتحيا القايد صالح",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.553,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "عندي 200 .150 الف للنهار مع المازوت دخان قهاوي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.842,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "150 الف للنهار مع المازوت دخان قهاوي",
+        "sentiment": "neu",
+        "confidence": 0.557
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "النرويج ياصديقي اغنى دولة من ناحية البترول",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.961,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "راهو علا غاز ولبترول واذا راني غالط صححلي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.923,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الدراسة سياسة الوصول لرأس مالية والاستثمار ان سياسة لغة التمكين والتعامل لغات علية فرنسية ايطاليةفهم نوع الصفقات الدولية مختصر بنزين مازوت الصين الجزاىر المصدر PSA سكيكدة البترول امريكا لغة إنجليزي PSA Skikda عربي فرنسي عنابة ...الخ النشاطات العسكرية المحافظة السياسية معايش شريعة اولياء وجعل الرجل المناسب مكان مناسب capacité",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.885,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هدا بلد المليون ونصف شهيد و بلد البترول أحفاد الكراغلة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "المشكل ليس في قانون المرور ولا في زيادة البنزين ولا في مسلسل البطحة كما تقول لأنك خرجت على الموضوع تماما المشكل في سوء التسيير والقرارات العشوائية الغير مدروسة مثلا فضيحة ملف السيارات حدث ولا حرج عام ينطح عام ولا جديد يدكر وو...للحديث بقية الله يرحم الشهداء ويحفظ الجزائر 🇩🇿 -ي6ص",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.903,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "المشكل ليس في قانون المرور ولا في زيادة البنزين ولا في مسلسل البطحة كما تقول لأنك خرجت على الموضوع تماما المشكل في سوء التسيير والقرارات العشوائية الغير مدروسة مثلا فضيحة ملف السيارات حدث ولا حرج عام ينطح عام ولا جديد يدكر وو",
+        "sentiment": "neg",
+        "confidence": 0.969
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ممكن تعمل لنا في قناة انس جيوغرافيك موضوع الزواف مصفر الوجه لما كان يصرح بالمعيز وهو نازل من الدشرة وبعدين تحلب واصبح يتحكم ويسرق في مؤسسات الدولة ودراهم الشعب عن طريق تحكمه في مؤسسة الخطوط الجوية الجزائرية ونفطال وسونطراك ..... صور معزة صفرة كيما صاحبها مصفار الوجه",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.989,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "علاه متقولش وين راه زيت وين راه السكر وين راهي السميدة في بزكرة القوي هو لي يديها زعم عدنا الكاز والبترول كيما راك تكول بصح مزال تخلصوها عند ربي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.743,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids",
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هدي ماش زيادات هد فتفوت خبز بلاد غاز والبترول لصواردها كامل رايحين لبرا و لتوانسة وشعبها مزال يسوفري",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.988,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "هدي ماش زيادات هد فتفوت خبز بلاد غاز والبترول لصواردها كامل رايحين لبرا و لتوانسة وشعبها مزال يسوفري",
+        "sentiment": "neg",
+        "confidence": 0.988
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "افتح حساب gofundme باش يدعموك ب 1200 دولار تع البنزين !",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.736,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الفازلين مسرطنة هو من مشتقات البترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.96,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "انت وزير ؟؟ كيفاش تخلي حتي تظلم البلاد من المفروض عندك معطيات تقول متي الفيول ينتهي و من المفروض راك بديت صدكة صدكة بمدة. و انت ايها الوزير في برنامج توني خليفة عيبت فالوقود الجزائري و قلت لا يفي بالمواصفات العالمية...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.996,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مشكلة مش فسيارة تما مازوت غالي ولسونس وكاين نقل متوفر بأنواعه سما سيارات ماشيين تجيبهم بسومة طرية وفي اقل وقت لان تكاليف تكون فلصرونس وكراء سكن وغيرها",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.926,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "مشكلة مش فسيارة تما مازوت غالي ولسونس وكاين نقل متوفر بأنواعه سما سيارات ماشيين تجيبهم بسومة طرية وفي اقل وقت لان تكاليف تكون فلصرونس وكراء سكن وغيرها",
+        "sentiment": "neg",
+        "confidence": 0.926
+      },
+      {
+        "aspect": "availability",
+        "text": "مشكلة مش فسيارة تما مازوت غالي ولسونس وكاين نقل متوفر بأنواعه سما سيارات ماشيين تجيبهم بسومة طرية وفي اقل وقت لان تكاليف تكون فلصرونس وكراء سكن وغيرها",
+        "sentiment": "neg",
+        "confidence": 0.926
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يا اخي في اروبا يستعملون غاز البوتان مثلنا وليس عندهم هذا المشكل...لا بد من تطوير المنتجات الغازية هذه المنتجات من عهد لا أدري...",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.813,
+    "segments": [],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لمروك ماعندكم لا لحم ولا غاز ولا بترول😂 عندكم غير لحم أختك 😂",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.708,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نسبة بترول فالخليج جزائريات أكثر 😁",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.657,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يا ولد الهم، الحادث وقع بسبب رجال الدرك، كانو يطاردون مهرب بنزين وكانو يطاردونه وهو يسوق في الإتجاه المعاكس يعنى فى خط الحافلة. في كل الدول يمنع مطاردة المجرمين في الطرقات. هل هاد المهرب كان سيطير إلى كوكب آخر اشدوه اشدوه دون مطاردة. أما ساق الحافلة وما يجب ولا يجب راك غير دافع على العصابة يا بوصبع",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "تحي الجزاءر يجب على اخواننا الجزاءرين الجذر من العملاء الذين ينشر ثقافة تثبيط وتجدهم اينما كان تجمع شعبية خاصة في وسائل النقل ومحطات الوقود و منتزهات مقاهي معطاعم مهامهم خفض معنويات المواطنين ينشر التشاءم وتركيز على زعمهم غباء المعيشة وتشاءم بالنسبة للعمل يجب على اخواننا الجزاءرين الابلاغ على هذه الشرذمة الخاءنة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.95,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بداية العد التنازلي، ،، الحراك الشعبي الشاب المبارك ماناش راضي قادم بقوة بمعية شباب ضباط وجنود الجيش الشعبي الحر لتحرير الجزاءر الشابة المغتصبة السليبة من طواغيت شيوخ خنرالات الهلوسة والارهاب الاستعمارية الصهيونية العجوزة خنرالات كوكايين بترودولار سوناتراك 1500.000.000.000 دولار المنهوبة شنقريحة الصهيوني الاحتلال الهلوسة خوذة الايليزي نيرون حراءق القباءل المفتعلة المقصودة وخليلاه نزار الاستعمار المجزرة وتوفيق الاستبداد المذبحة سفاحي العشرية السوداء البشعة الفضيعة التي راح ضحيتها اكثر من 250.000 الف جزاءري وجزاءرية عزل أبرياء ودميتهم مسيلمة الكذاب الصهيوني تبون صانع الطوابير المنكوبة والسيولة وطوابير محطات البنزين المخروبة وطوابير البؤس والجوع والعطش المشؤومة وطوابير الصحة المعدومة وطوابير المؤونة الغذائية المفقودة وطوابير مياه الشرب المقطوعة وطوابير كبش القرعة الشنقريحية التبونية المفضوحة، ،،",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.925,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "000 الف جزاءري وجزاءرية عزل أبرياء ودميتهم مسيلمة الكذاب الصهيوني تبون صانع الطوابير المنكوبة والسيولة وطوابير محطات البنزين المخروبة وطوابير البؤس والجوع والعطش المشؤومة وطوابير الصحة المعدومة وطوابير المؤونة الغذائية المفقودة وطوابير مياه الشرب المقطوعة وطوابير كبش القرعة الشنقريحية التبونية المفضوحة",
+        "sentiment": "neg",
+        "confidence": 0.991
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "أموال البترول وألغاز الجزائري كلها خصصت للكدب",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.927,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ربى عذر اقبح من ذنب كلنا نعلم أن زيادة الوقود يعني زيادة في كل السلع بحجة نقل السلع وستتغير تسعيرات التنقل والمواطن اول من سيدفع وآخر من يعلم هل هذا مقصود كأنما هنالك من يريد أن يزعزع الاستقرار في هذا الوطن بعدما قطعنا أشواط وفككنا مخططات كثيرة يريدون تفجير الأوضاع من الداخل مهما كانت زيادات قليلة فارتدادها على السوق والاسعار سيكون بلا سقف سبحان الله ما ذا يحدث",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.955,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ربى عذر اقبح من ذنب كلنا نعلم أن زيادة الوقود يعني زيادة في كل السلع بحجة نقل السلع وستتغير تسعيرات التنقل والمواطن اول من سيدفع وآخر من يعلم هل هذا مقصود كأنما هنالك من يريد أن يزعزع الاستقرار في هذا الوطن بعدما قطعنا أشواط وفككنا مخططات كثيرة يريدون تفجير الأوضاع من الداخل مهما كانت زيادات قليلة فارتدادها على السوق والاسعار سيكون بلا سقف سبحان الله ما ذا يحدث",
+        "sentiment": "neg",
+        "confidence": 0.955
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "المغرب لا بترول ولا غاز والدرهم أغلا من الدينار مسؤولين في الجزائر فاشلين المخزن أصبحا يتلاعب بالحزائر. يجب محاسبة من المسؤول علي هاذا التدهور",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.995,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "المغرب لا بترول ولا غاز والدرهم أغلا من الدينار مسؤولين في الجزائر فاشلين المخزن أصبحا يتلاعب بالحزائر",
+        "sentiment": "neg",
+        "confidence": 0.995
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "-mf6cp الوقود راه باطل في دزاير تحيا عمي تبون ان شاء الله يعود المازوت 60 دج و البنزين 90 دج",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.812,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "-mf6cp الوقود راه باطل في دزاير تحيا عمي تبون ان شاء الله يعود المازوت 60 دج و البنزين 90 دج",
+        "sentiment": "neg",
+        "confidence": 0.812
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الناس كرهت هذه الزيادات الغير مبررة في أسعار البنزين و المحروقات لانو الزيادة في مادة البنزين يعني زيادة في كل شيئ و إنهيار القذرة الشرائية للمواطن خلاص خلاص كرهتونا حياتنا",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.995,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الناس كرهت هذه الزيادات الغير مبررة في أسعار البنزين و المحروقات لانو الزيادة في مادة البنزين يعني زيادة في كل شيئ و إنهيار القذرة الشرائية للمواطن خلاص خلاص كرهتونا حياتنا",
+        "sentiment": "neg",
+        "confidence": 0.995
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "أين قناتكم اليتيم التي تتكلم يوميا عن المغرب الذي لا يتوفر لا على. غاز ولا بترول",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.791,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "حلمها تقرا هندسة كهربائية لانها لا تملك كهرباء في منزلها هذا هو المعنى الحقيقي للنجاح ان تجعل معاناتك وقودا لبلوغ اهدافك لا لحرق نفسك قصة ملهمة وهذا النوع من الناس لي يستاهل دعم وكلي ثقة انها ستبتكر شيئا سيسهل على من يعيشون نفس معاناتها الحصول على الكهرباء مستقبلا",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.985,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "تبون بوحجرة يعزي الجزائريين على البنزين مكانش😂😂",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.807,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "تبون بوحجرة يعزي الجزائريين على البنزين مكانش😂😂",
+        "sentiment": "neu",
+        "confidence": 0.807
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "missing_cue_not_negative"
+    ]
+  },
+  {
+    "comment": "هذ ا الشي قبل مايذيد يرفع الاجور لي واعد بيها الرائيس .حابين من ظرك يذيدو الاسعار هذا واش خممتو لقيتوه ساهل .حابين تاكلو الذيادة قبل ما يتوشيها المواطن فالشهرية .هذا فنقل برك خلي خوايج واحد اهرين ظرك لي يوجعو راسو يذيد فاالاسعار وتحسين .الخدمات والتوقيت علاش مهدرتوش عليهم. علاش كاين غير هذا الحل ذيادة فالاسعار من جيب المواطن.وعلاش متنقسولهمش فالمازوت لي يخدمو بيه. تنقصولهم فالضرائب والجباية في التأمين .هذو حلول بلا مانتوشيو جيب المواطن ورفع والاسعار .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.918,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "حابين من ظرك يذيدو الاسعار هذا واش خممتو لقيتوه ساهل",
+        "sentiment": "neg",
+        "confidence": 0.883
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لماذا لا تحرقهم الدولة بالغاز او رشهم بالبنزين ثم ولع فيهم عود كبريت؟",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.956,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Il est nécessaire de procéder au renouvellement du parc automobile tout en retirant progressivement de la circulation les véhicules de plus de trente ans. Parallèlement, les contrôles techniques doivent être renforcés afin de garantir un niveau d’exigence élevé en matière de sécurité et d’émissions. La vignette, quant à elle, devrait être modulée en fonction de l’âge du véhicule ...plus celui-ci est ancien, plus son coût serait élevé. Il conviendrait également d’augmenter le prix des carburants, tout en investissant massivement dans l'amélioration des transports publics, afin d’offrir une alternative efficace, écologique et accessible à tous.❤️🇩",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.899,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "Il conviendrait également d’augmenter le prix des carburants",
+        "sentiment": "neu",
+        "confidence": 0.703
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الدلاع خويا يسقوه بالمازوت",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.953,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "الدلاع خويا يسقوه بالمازوت",
+        "sentiment": "neg",
+        "confidence": 0.953
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "و البنوات باينين ملاح ؟ لأنو كي تروح لسوناطراك تعمر المازوت يعطوك 04 بنوات إيريس باطل من أجل سلامة المواطن",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "و البنوات باينين ملاح",
+        "sentiment": "neu",
+        "confidence": 0.62
+      }
+    ],
+    "products": [
+      "Diesel",
+      "Light-duty tires"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "محطات البنزين نورمالمو عندها مولدات كهربائية",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.945,
+    "segments": [
+      {
+        "aspect": "station facilities",
+        "text": "محطات البنزين نورمالمو عندها مولدات كهربائية",
+        "sentiment": "neu",
+        "confidence": 0.945
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "علاه يا تبون علاه يا قيسون عاقبتونا في الصيف خليهم في قارتهم و نيفتهم و غازهم و بترولهم و سياحتهم علاه لقلق سكر الحد.الهمجية مرفوضة حاشا الاقلية...",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الرجل يسكن هنا في المغير بالجزائر،ويعمل في شركة بترولية،ذهب لمدة ست اشهر لمصر لإجراء عملية القلب،ليس متفصل عن اسرته،هو صرح بهذا في نفس الفيديو،الم تسمعه؟!!",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.757,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Ach man charaf fa balad islamy adda3ara mourakhasa hatta sbahtou n 2 au monde entier en prostitution d après le rapport de l onnu en 2020 !!?? Fin houwa acharaf et ntouma n1 au monde arabe fa choddoud al jinsy, ach man charaf et les actrices algériennes des films pornos c est des vrais vedettes en Europe entière ach man charaf ila l3askar hakamkoum et hagarkoum man 63 jusqu'à maintenant et c est les mêmes khawana ly kanou khaddamin m3a franca et kanou ya9atlou lmoujahidid al ahrar , ach man charaf et tawabér koul youm fa blad le pétrole et le gaz, ila kan hada houwa acharaf lah yan3al boh charaf, hady raha al madalla",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.88,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هزي حكايتك وقودي لبعيد تبقاوى مخلوعين",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.857,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نييك امهاتكم تبون الرخيس خمس سنين غالق استيراد السيارات يا ابناء العاهرات نطاف فرنسا تعاقبوا فالشعب اسيادكم المغاربة لا غاز ولا بترول وموفرين لشعبهم كل انواع السيارات",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "DRAHAME LGAZ OL PÉTROLE DAWHA LMORTAZIKA DYAL POLIKHARYOU 😂😅",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.435,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "DRAHAME LGAZ OL PÉTROLE DAWHA LMORTAZIKA DYAL POLIKHARYOU 😂😅",
+        "sentiment": "neg",
+        "confidence": 0.435
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "Vous ne ressembler pas aux payés producteurs de gaz est de pétrole",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "في الدقيقة 06:40 هاد مش بنزين هادا الزيت المحروق تع السيارات la vidange",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.833,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "في الدقيقة 06:40 هاد مش بنزين هادا الزيت المحروق تع السيارات la vidange",
+        "sentiment": "neg",
+        "confidence": 0.833
+      }
+    ],
+    "products": [
+      "Fuel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "كاين غاز البوتان يدو كلش معاهم باين مام الفرنوات وكسارن كبار",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.905,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "كاين غاز البوتان يدو كلش معاهم باين مام الفرنوات وكسارن كبار",
+        "sentiment": "neu",
+        "confidence": 0.905
+      }
+    ],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_quality"
+    ]
+  },
+  {
+    "comment": "علاش انا قلت يحوسو على البترول 😂 🤔 افهم سؤالي أخي",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.968,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ديرو في بالكم المعنى تع الزيت في هذ المسلسل هو البترول",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.948,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لا عزاء للكراغلة الراضين بالذل والهوان في بلاد الغاز والبترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Malheureuux Algérie pays riche en pétrole hydrocarbuures",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.969,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le pays de pétrole 😄😄",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.635,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يمكنك أن تنتقد و لكن بشرط أن تظهر أن لديك مستوى علمي ... فعلا حديث الرئيس هش حيث يجب أن يكون بنسبة التصدير خارج المحروقات لأن رقم الصادرات يرتفع دائما طبيعيا لنمو الأسواق و زيادة عدد السكان، و مع ذلك فقد كان 2.8 مليار بنسبة 8% في 2019 و وصل إلى 4.7 مليار بنسبة 10% في 2024 خارج الثلاثة منتجات الريعية الأساسية و هي: الغاز، البترول الخام، منتجات بترولية مكررة. أكبر رقم تم إنجازه في 2023 حيث وصل 5.6 مليار دولار. يمكنك عمل بحث بسيط و مراجعة أرقام المنظمة العالمية للتجارة الدولية OEC.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.794,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "فعلا حديث الرئيس هش حيث يجب أن يكون بنسبة التصدير خارج المحروقات لأن رقم الصادرات يرتفع دائما طبيعيا لنمو الأسواق و زيادة عدد السكان",
+        "sentiment": "neu",
+        "confidence": 0.868
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "واش من العالم صح منك ، لعبنا مع الأردن برك تمنيك هذاك مدرب !؟ ياو الله لوكان لعبنا مع فريق صحيح غير شوط لول ندو 5 ادي حكيتك وقود",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.976,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نهار يتقاضى البترول والغاز ممكن الجزائر تكفض على دراعها وتبدى الخدمة دبا فلوس البترول والغاز منوماهم.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.982,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لي شريكة نفطال فقط اما الشعب 😂😂",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.782,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ادي حكايتك وقود متعرفش متهدرش هه",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.699,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "ادي حكايتك وقود متعرفش متهدرش هه",
+        "sentiment": "neu",
+        "confidence": 0.699
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "تبكي على البصل أو على البنزين وعلى الصندوق النقد الدولي على التطبيع ...😂",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.627,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Ennahar égout. Faite une enquête, et dite la vérité. L Algérie exporte du gaz et du pétrole depuis 1962. A ce jour les citoyens suffoquent.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.97,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "طز... واش درتو بدراهم البترول والغاز باه تديرو بدراهم لحليب",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.644,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "واش درتو بدراهم البترول والغاز باه تديرو بدراهم لحليب",
+        "sentiment": "neu",
+        "confidence": 0.877
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Kahina Benzine حبيبة قلبي زوري قناتي والله رائعة جدا ربي يفرحك",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.998,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "😂😢pays de petrol et du gaz.chouff yaa amhoum taboune et sidhom chengriha...firakk yaa el maazouzi et benchekh...zazair adios...pitie bouniff",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.96,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "لقد عرف سعر البرميل من البترول انخفاض كبير ب 20 دولار في شهرين و هو ما سيدخل البلاد في مجاعة لان كل المداخيل سياخذها الجيش لضرب الشعب كما حدث في 90.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.986,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "لقد عرف سعر البرميل من البترول انخفاض كبير ب 20 دولار في شهرين و هو ما سيدخل البلاد في مجاعة لان كل المداخيل سياخذها الجيش لضرب الشعب كما حدث في 90",
+        "sentiment": "neg",
+        "confidence": 0.987
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Dans la rue, le crime est devenu monnaie courante dans tous les quartiers, en ville comme à la campagne... C'est une décennie noire et dangereuse qui frappe au cœur de la société algérienne... Il faut mettre en œuvre la loi antiterroriste, dont l'objectif est d'éliminer les trafiquants et les vendeurs de substances psychotropes... Le Parlement algérien doit sonner l'alarme et prendre des mesures pour éradiquer ce phénomène... Cette jeunesse désorientée est le carburant d'événements futurs bien plus dangereux que ceux du 5 octobre 1988.",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.539,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "لكن المشكلة أن تصدير الجزائر قليل من البترول معظمه يروح استهلاك داخلي ليصونص و مازوت ... 😂😂 سنستفيد بعض الدولارات فقط",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.802,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اي بصح وعلاش تبون هاو يقول غير ما خطب وقال بلي نحاسب كامل المسؤولين باش يخدمو والجزاير هاي تمشي ريڨلو واحد مايدخل في شؤوننا والشباب كامل هام يدو فالمنحة تاع البطالة ياك البطالة لي فعمرهم 40سنة و ماصابوش خدمة علاه مايمدلهم ولوكان مليون فالشهر باش تكون شوي عدالة المفروض ثاني دراهم لي داوهم الأفارقة نص بالنص نص يقسمهم للناس البطالين فايتين 40 سنة و يأمر المسؤولين يسڨمو شوي الطرقان ويمد السكاني لمغابين مساكن لساكنين فالباطيمات لمهرية والناس لي ماعندهمش مأوى هذا منكر وباطل جزاير حجم قارة عندنا الخيرات والدراهم تع البترول ماتاكلهمش النيران و ماعرفوش يسيروها هاذ لبلاد و جابلي ربي تبون مش يستنى اوامر تع الرئيس مقارون هذا باش يريڨل لبلاد واشن هذا حسبنا الله و نعم الوكيل فيهم",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.99,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ايهوه وش راك تخلط المدرسة العليا للفنون تخرج مهندس مثلا المدارس متعددة تقنيات معاهد البترول معاهد المحروقات الميكانيك الخ...ذو الهندسة 🤌",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.717,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "كنا زمان التسعينات البنوات يطايشو في نفطال انا بدلت 4 بنوات ميشلان بقاو في السيارة حت بعتها اين هو مصنع ميشلان الجزائر لكن هناك من يريد الشر للبلاد",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.963,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "كنا زمان التسعينات البنوات يطايشو في نفطال انا بدلت 4 بنوات ميشلان بقاو في السيارة حت بعتها اين هو مصنع ميشلان الجزائر",
+        "sentiment": "neu",
+        "confidence": 0.942
+      }
+    ],
+    "products": [
+      "Light-duty tires"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_quality"
+    ]
+  },
+  {
+    "comment": "عندما يزورون الاجانب الجزائر حينها ترفع منحت السفر مثل بلدان العالم او تريدون منحت السياحة من مداخيل البترول والتمر هه",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.822,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ضبط الاسعار وهامش الربح لكل السلع والمواد الواسعة الاستهلاك والمنتجات الصناعية والخدمات الطبية عند الخواص من الغلاء الفاحش وكذلك السماح للشعب باقتناء مركبات الديزل والبنزين بتخفيضات جمركية من سيارات سياحية ونفعية وشاحنات وحافلات واليات لحل الازمة نهاءيا وعدم رهن مصير الشعب بوكلاء محتكرين فيها حماية للمستهلك خير فمهما بلغت قيمة الزيادة في الاجور في ضل هذا الغلق والاحتكار والغلاء الفاحش لا تنفع شيءا والضحية هو المواطن فمن العيب ان يتنقل الجزاءريون في طوابير عبر الحدود الى ليبيا لاقتناء الإجهزة والمعدات ويجدونها باسعار معقولة ومن العيب ان يتنقل الجزاءريون للعلاج بتونس والجزاءر عاجزة عن بناء العيادات المتخصصة في كل ولايات الوطن باسعار تنافسية ومن العيب ان يعجز الجزاءري عن شراء او تجديد سيارة الاجرة او شاحنة او حافلة النقل بسبب الندرة والغلاء الفاحش والشعب تقتله الحوادث يوميا بسبب المركبات المهترءة التي امتلات بها الطرقات الجزاءرية",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.978,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ضبط الاسعار وهامش الربح لكل السلع والمواد الواسعة الاستهلاك والمنتجات الصناعية والخدمات الطبية عند الخواص من الغلاء الفاحش وكذلك السماح للشعب باقتناء مركبات الديزل والبنزين بتخفيضات جمركية من سيارات سياحية ونفعية وشاحنات وحافلات واليات لحل الازمة نهاءيا وعدم رهن مصير الشعب بوكلاء محتكرين فيها حماية للمستهلك خير فمهما بلغت قيمة الزيادة في الاجور في ضل هذا الغلق والاحتكار والغلاء الفاحش لا تنفع شيءا والضحية هو المواطن فمن العيب ان يتنقل الجزاءريون في طوابير عبر الحدود الى ليبيا لاقتناء الإجهزة والمعدات ويجدونها باسعار معقولة ومن العيب ان يتنقل الجزاءريون للعلاج بتونس والجزاءر عاجزة عن بناء العيادات المتخصصة في كل ولايات الوطن باسعار تنافسية ومن العيب ان يعجز الجزاءري عن شراء او تجديد سيارة الاجرة او شاحنة او حافلة النقل بسبب الندرة والغلاء الفاحش والشعب تقتله الحوادث يوميا بسبب المركبات المهترءة التي امتلات بها الطرقات الجزاءرية",
+        "sentiment": "neg",
+        "confidence": 0.978
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "أين ثروات الغاز والبترول البهييمة نتاع شنقريحة 😂😂كل العدس وبلع نباح 😂😂",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.746,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "1_ Économie qui ne produit rien → pas de devises. 2_ Dépendance totale au pétrole. 3_ Marché parallèle qui dicte la loi. 4_ Banque archaïque incapable d’absorber les devises. 5_ Absence de vrai fonds souverain. 6_ Trop de dinars en circulation, valeur en chute. 7_ Aucune exportation diversifiée. Voilà les vraies raisons, le reste c’est du bruit.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.995,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "دراهم البترول قليل مقارنة بدراهم الحشيش وبيع اللحوم البيضاء تحت مسمى السياحة 👌😉",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.436,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "رغم أني لا أتفق معك في بعض أطروحاتك، إلا أن كل ما ذكرته في هاذ المنشور صحيح. و لكن أظن أن ينقص أمر فالطرح، و هو أن يجب أيضا التكلم عن الكميات المصدرة من البترول و الغاز، يعني متوسط السعر وحدو لا يكفي.",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.623,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "يعني متوسط السعر وحدو لا يكفي",
+        "sentiment": "neg",
+        "confidence": 0.885
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "مشارع مخاطرة برأس المال كمجال البترول كذالك .عندها محطات كتجربة الشريك الأجنبي افضل من تمويل تقليدي ....زد على ذالك 51/49 محددة المدة عشرين سنة استغلال ويصبح المصنع جزائري على ما اظن",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.834,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "زد على ذالك 51/49 محددة المدة عشرين سنة استغلال ويصبح المصنع جزائري على ما اظن",
+        "sentiment": "neg",
+        "confidence": 0.596
+      }
+    ],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "نواب ...زيادات الوقود على بالكم بيها ...في خدمة من انتم ربي وكيلكم",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "زيادات الوقود على بالكم بيها",
+        "sentiment": "neg",
+        "confidence": 0.919
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اعلى طموبيل واش فخباركوم الجزائر اكبر من قاطر فالحجم اتمتليك الكبار من قطر بترول والغاز شوف قطر فين الجزائر باقة فين",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.964,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "عنوان. خرطية موقع عليها دول موجودة في جدولة. علاه مقلتش دول مصدوة بترول ولا منتجة للقمح على محددتش",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.991,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بلاد غاز بترول ، حديد ونصف الشعب يطلب",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.952,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "هذا الدليل يثبت ان بوتفليقة و تبون لايعرفاني ما معنى التسيير و بتصرفاتهم العفوية ضيعوا ملايير من اموال الشعب. تعال معي حتى تفهم ما اقول. بعد ان دشن بوتفليقة الطريق السيار شرق-غرب، قرر ربط تيزي وزو بهذا الطريق. المشروع هو بناء طريق سيار جديد بين تيزي وزو و بويرة و لكن الارجح و الانجح ان يقوم بطريق سيار جديد يربط تيزي وزو بالرعاية. لماذا ؟ المسافة بين العاصمة و تيزي وزو هي 80 كلم و لكن اذا اخترت ان تمر عبر الطريق السيار تيزي وزو بويرة فتصبح المسافة 160 كلم. لو بنى طريق سيار جديد بين رغاية و تيزي وزو فبهذا سيربط تيزي وزو بالطريق السيار و خاصة ينفع و يخفف عن مواطن تيزي وزو و بومرداس عبأ الطريق و بهذا الطريق الجديد المسافة بن تيزي وزو و الجزائر تتقلص الى 70 كلم و بهذا المواطن والشعب و الدولة ربحوا كلهم. لان 70 كلم خير من 160 كلم و زيد يربح العجلات قطع الغيار الوقت و البنزين وو كل هذا المال سنستثمره في بناء منشات اخرى و وفرنا للمواطن رفاهية و راحة بالطريق السيار الجديد و ل استفادت منه ولاية بومرداس تيزي وزو و الجزائر العاصمة و هناك منافع كثيرة اخرى",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.972,
+    "segments": [],
+    "products": [
+      "Light-duty tires",
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "ans la misère avec le gaz et pétrole, avec la ferraille vous allez finir casseurs!!",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.993,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "made in china hadhi darlha kit gpl",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.905,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "made in china hadhi darlha kit gpl",
+        "sentiment": "neu",
+        "confidence": 0.905
+      }
+    ],
+    "products": [
+      "Special refined products"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "confident_neu_on_quality"
+    ]
+  },
+  {
+    "comment": "ادي حكايتك وقود يا جاهل الرسول عليه السلام قال عليكم بسنتي وسنة الخلفاء الراشدين من بعدي يجي جاهل كيفك ينكر السنة تبا لهذا الرقي الذي تتكلم عنه .",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.543,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "هه ومع كل هاذا تبقى الجزاءر اكبر واقوى واغنى واجمل واشرف من زريبتك طوابير على سلعة بلادي اشرف من طوابير على قفة الصهاينة اما الغاز موجود فالجزاءر فالحنفيات وسعره هو والكهرباء في فاتورة واحدة بين مءة ومءتان درهم في ثلاثة أشهر هه الحليب درهم ونص هه المازوت زوج درهم هه الزيت عشرة لترات تسعين درهم هه سير لقوقل يفهمك من هي الجزاءر يامستحمر السكن فابور منحة البطالة حتى للنساء ربات البيت الدواء فابور الدراسة فابور وو والكثير من الامور نخاف عليك تموت بالقنطة لو ذكرتها لك يالعياشي الديوث تحيى الجزاءر ويحيى الجيش الوطني الشعبي سليل جيش التحرير الوطني وهاذا لايفهمه كلاب الصهاينة والعلويين ومن تربو على العبودية",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.755,
+    "segments": [
+      {
+        "aspect": "availability",
+        "text": "هه ومع كل هاذا تبقى الجزاءر اكبر واقوى واغنى واجمل واشرف من زريبتك طوابير على سلعة بلادي اشرف من طوابير على قفة الصهاينة اما الغاز موجود فالجزاءر فالحنفيات وسعره هو والكهرباء في فاتورة واحدة بين مءة ومءتان درهم في ثلاثة أشهر هه الحليب درهم ونص هه المازوت زوج درهم هه الزيت عشرة لترات تسعين درهم هه سير لقوقل يفهمك من هي الجزاءر يامستحمر السكن فابور منحة البطالة حتى للنساء ربات البيت الدواء فابور الدراسة فابور وو والكثير من الامور نخاف عليك تموت بالقنطة لو ذكرتها لك يالعياشي الديوث تحيى الجزاءر ويحيى الجيش الوطني الشعبي سليل جيش التحرير الوطني وهاذا لايفهمه كلاب الصهاينة والعلويين ومن تربو على العبودية",
+        "sentiment": "pos",
+        "confidence": 0.755
+      },
+      {
+        "aspect": "price",
+        "text": "هه ومع كل هاذا تبقى الجزاءر اكبر واقوى واغنى واجمل واشرف من زريبتك طوابير على سلعة بلادي اشرف من طوابير على قفة الصهاينة اما الغاز موجود فالجزاءر فالحنفيات وسعره هو والكهرباء في فاتورة واحدة بين مءة ومءتان درهم في ثلاثة أشهر هه الحليب درهم ونص هه المازوت زوج درهم هه الزيت عشرة لترات تسعين درهم هه سير لقوقل يفهمك من هي الجزاءر يامستحمر السكن فابور منحة البطالة حتى للنساء ربات البيت الدواء فابور الدراسة فابور وو والكثير من الامور نخاف عليك تموت بالقنطة لو ذكرتها لك يالعياشي الديوث تحيى الجزاءر ويحيى الجيش الوطني الشعبي سليل جيش التحرير الوطني وهاذا لايفهمه كلاب الصهاينة والعلويين ومن تربو على العبودية",
+        "sentiment": "pos",
+        "confidence": 0.755
+      }
+    ],
+    "products": [
+      "Diesel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "استاد ماديريش الاحتكارات الكبرى للبترول هاد سؤال درناه",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.988,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يا حسرا بلاد الغاز والبترول",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.982,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الخروف اشريوه من دراهم البترول وين راكم عايشين بركات الكذب",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.996,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بترول ولغاز راهم معيشين الشعب ياواحد لبغل",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.992,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "بترول ولغاز راهم معيشين الشعب ياواحد لبغل",
+        "sentiment": "neg",
+        "confidence": 0.992
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Far Ah اختي عفوا واشاهي طابونة ؟؟ انا مفهمتش الى هي قرعة تاغاز البوتان ولا حاجة اخرى ؟؟!؟",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.846,
+    "segments": [],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اين ذهبت الملايير من الدولارات من البحبوحة البترولية الخزاءرية؟",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.701,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "حسبي الله ونعم الوكيل بلاد البترول و نخلصوه من روحنا.",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.974,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "وين راهي دراهم البترول وعلاه الناس متهدرش علي حقهم يلزم تتحركو 😮😮",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.866,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "-ip6jg هه مليون دولار نشري نساءكم كامل اجعلهم جواري هه البترول والغاز يتكلم اما عن دخلي شخصيا لا يقل يوميا عن عشرون الف دينار تعال نعمل مناضرة مباشر ونعرض ما يمتلكه كلانا ونعمل مقارنة لعلمك ان ما اصرفه بنزين يوميا يكفي لاعالت أسرتك وجيرانك معضم حياتي قضيتها اتجول بالسيارة من الفجر إلى بعد المغرب للعمل وقضاء حاجياتي هه روح سوق الكروصة وتهلى فالحمار بكراك ما تشكل",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.901,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "-ip6jg هه مليون دولار نشري نساءكم كامل اجعلهم جواري هه البترول والغاز يتكلم اما عن دخلي شخصيا لا يقل يوميا عن عشرون الف دينار تعال نعمل مناضرة مباشر ونعرض ما يمتلكه كلانا ونعمل مقارنة لعلمك ان ما اصرفه بنزين يوميا يكفي لاعالت أسرتك وجيرانك معضم حياتي قضيتها اتجول بالسيارة من الفجر إلى بعد المغرب للعمل وقضاء حاجياتي هه روح سوق الكروصة وتهلى فالحمار بكراك ما تشكل",
+        "sentiment": "neg",
+        "confidence": 0.901
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بلاد الغاز والبترول واحنا شاذين الصف على لحليب حشومة هذا شي 😮😮",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.982,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "صحيح يتكلمون عن الحريق في كل الفيديوهات بدون أن يدكرون ما كان سببه une bougie une butane de gaz لم يعطون أيتها معلومة",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.97,
+    "segments": [],
+    "products": [
+      "Butane & propane cylinders"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الايادي الخارجية هي لي زادت المازوت و السلعة ؟",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.92,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "الايادي الخارجية هي لي زادت المازوت و السلعة",
+        "sentiment": "neu",
+        "confidence": 0.579
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "المهرج ترامب سوف يكون السبب في ارتفاع اسعار البترول الى 400 دولار انشاء الله و هذا سوف يقلب موازين القوى و كل العالم سوف ينقلب على امريكا و اقصد الشعوب سوف تقف في وجه حكوماتها و العملاء و الخونة الذين يعملون من اجل امريكا و اسرائيل و يا ايه الشعب الامريكي استيقظ افق من نومك و سباتك من الشعرارات الكاذبة و انت اول من يستغل و انا اقصد ضريبة الفرد التي لاتوجد في اي بلد في العالم الا في امريكا يا ايه الشعب الامريكي اخرج الى شوارع و ابحث عن الحقيقة التي هي مخفي عنك لان نسبة الفقر في امريكا رهيبة و لا احد يتكلم نها ايها الشعب الامريكي سوف لن تستطيع ان تسديد فاتوراتك و ديونك لي البنوك و سوف تكون عبد الى اخر عمرك انا ادعوكم الى عصيان مدني و يكون سلمي و انا ايضا اوجه رسالتي الى الشرطة و الجيش الامريكي ادعوكم لي عصيان و ايضا الوقوف مع الشعب الامريكي ضد ترامب و كل الادارة من اجل استرجاع حقوقكم المدنية و ثرواتكم المنهوبة من مجموعة شواذا و ما قضية اوبستين الا قطرة من بحر جرائم لي لي السياسيون الامريكيون و ايضا المخابرات الامريكية التي تعمل من اجل روتشيلد و روك فيلر ... البترول الى 400دولار انشاء الله ابشرو",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.939,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "المهرج ترامب سوف يكون السبب في ارتفاع اسعار البترول الى 400 دولار انشاء الله و هذا سوف يقلب موازين القوى و كل العالم سوف ينقلب على امريكا و اقصد الشعوب سوف تقف في وجه حكوماتها و العملاء و الخونة الذين يعملون من اجل امريكا و اسرائيل و يا ايه الشعب الامريكي استيقظ افق من نومك و سباتك من الشعرارات الكاذبة و انت اول من يستغل و انا اقصد ضريبة الفرد التي لاتوجد في اي بلد في العالم الا في امريكا يا ايه الشعب الامريكي اخرج الى شوارع و ابحث عن الحقيقة التي هي مخفي عنك لان نسبة الفقر في امريكا رهيبة و لا احد يتكلم نها ايها الشعب الامريكي سوف لن تستطيع ان تسديد فاتوراتك و ديونك لي البنوك و سوف تكون عبد الى اخر عمرك انا ادعوكم الى عصيان مدني و يكون سلمي و انا ايضا اوجه رسالتي الى الشرطة و الجيش الامريكي ادعوكم لي عصيان و ايضا الوقوف مع الشعب الامريكي ضد ترامب و كل الادارة من اجل استرجاع حقوقكم المدنية و ثرواتكم المنهوبة من مجموعة شواذا و ما قضية اوبستين الا قطرة من بحر جرائم لي لي السياسيون الامريكيون و ايضا المخابرات الامريكية التي تعمل من اجل روتشيلد و روك فيلر",
+        "sentiment": "neg",
+        "confidence": 0.939
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "واش داك للإستدانة من الخارج مكفاوكش دراهم البترول والغاز نت راك تحفظ ومتفرقش المعاني نتاع الكلمات",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.967,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "سياسة وحدة بولونيين ديمقراطي و جمهوري في اتجاه دعم اسراءيل لتدمير العرب وأخد بترول بن سلمان",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.542,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "دولة لديها بترول وغاز وليس لديها بنية تحتية بالاد الخرطي",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.962,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "حتى طوماطيش تاع معصرة اديرولها مازوت باش طيب بلخف",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.827,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "حتى طوماطيش تاع معصرة اديرولها مازوت باش طيب بلخف",
+        "sentiment": "neu",
+        "confidence": 0.827
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "المفروض البترول وشابعو الشعب ماشي يجري علي الزيت لا حول ولا قوة إلا بالله العلي العظيم",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.916,
+    "segments": [],
+    "products": [
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "التتبيل بالبترول الخام ولا زيت نورمال ؟",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.989,
+    "segments": [],
+    "products": [
+      "Fuel",
+      "Lubricants & fluids"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "بترول ماشي كحل 😌",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.626,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "وايضا جميع المساعدات وايضا خزانات وقود وماء وغاز للطبخ ومواد غذاىءيه كثيره",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.679,
+    "segments": [],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "يعتقد أنه بضخ مليار و نصف دولار في بنك البريكس سيشتري قبول الانضمام في البريكس . غباء و سفاهة هه اقتصاد الريع البترولي الغازي لا يمكن قبوله 😂😂 و قال ليهم نسحب المليار في أي وقت هه مهزلة و مسخرة الرءيس الدمية 😊",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.97,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "نعودها الشعب يربح الشعر البترول طلع نورمال مو في وقت أوروبا في ازمة حنا نحونا غايا لكن كيف كيف",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.968,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "استراد سيارة محرك ديزل ليست ممنوعة ، و لكن ثمن الجمركة و ثمن TVA هو تقريبا ثلاث مرات جمركة البنزين",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.581,
+    "segments": [
+      {
+        "aspect": "price",
+        "text": "ثمن الجمركة و ثمن TVA هو تقريبا ثلاث مرات جمركة البنزين",
+        "sentiment": "neg",
+        "confidence": 0.956
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  },
+  {
+    "comment": "احنا خاطينا نستنوات في بترول يطلع ودنيا هانية",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.638,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "احنا خاطينا نستنوات في بترول يطلع ودنيا هانية",
+        "sentiment": "neu",
+        "confidence": 0.638
+      }
+    ],
+    "products": [
+      "Fuel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "البترول مشكيتش يجي يجي القمح بسكو جبوه العام لفات",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.861,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "اجمل مورسو لي خدمتوه تاع خدمه في محطة البنزين 😂😂 تموت بضحك",
+    "sentiment": "pos",
+    "model_sentiment": "pos",
+    "confidence": 0.987,
+    "segments": [
+      {
+        "aspect": "service",
+        "text": "اجمل مورسو لي خدمتوه تاع خدمه في محطة البنزين 😂😂 تموت بضحك",
+        "sentiment": "pos",
+        "confidence": 0.987
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "Le gaz et le pétrole et la misère dans le pays des cabranates et hayawanates",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.994,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الممثلين تاع زوج دورو ما تجيش عليهم classy staff لا وجه ولا زين ولا كاريزما ولا واقع، في الواقع العرايا لابس tn غاملة في كراعه ولا كوست ريحت البيطان لاسقة فيها لوكان تغسلها بالمازوت ما طير كم كثرة العرڨ وعدم الدوش",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.982,
+    "segments": [
+      {
+        "aspect": "quality",
+        "text": "الممثلين تاع زوج دورو ما تجيش عليهم classy staff لا وجه ولا زين ولا كاريزما ولا واقع",
+        "sentiment": "neg",
+        "confidence": 0.987
+      }
+    ],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الجزاءير فقط محطة بنزين يحرسه كابرنات فرنسا فقط",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.92,
+    "segments": [
+      {
+        "aspect": "safety",
+        "text": "الجزاءير فقط محطة بنزين يحرسه كابرنات فرنسا فقط",
+        "sentiment": "neg",
+        "confidence": 0.92
+      }
+    ],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الحاجة لي عرفتها في الكاميرا هذي فرق كبيير بين شاب تع تيزي وزو لي عمرولو المازوت شابع والعنابي لي يبيع هذا في البرتقال جيعان باين مولاها جوايع",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.771,
+    "segments": [],
+    "products": [
+      "Diesel"
+    ],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "الطالب الجامعي مهان 400 ألف لثلاث أشهر خاصة طلبة الطب !!؟؟ أساتذة المدرسة العليا ما وظفتوهمش و وظفتو صحاب المعريفة و الإدماج بطالين بشهادات جامعية و تفوق على مستوى دفعتهم يخلصوا 1300 كي هوما كي الأميين لي ما يعرفو لا يكتبو ولا يقراو ... مكانش حتى منح دراسية للخارج كيما أغلب الدول حتى ( الفقيرة ) وتقول تنظموا !! كون تنظموا لألف منظمة مش راح تكونوا احسن من أفقر دولة في المنظمة ... نعم انها الجزائر القارة البترولية وشعبها يهان",
+    "sentiment": "neg",
+    "model_sentiment": "neg",
+    "confidence": 0.988,
+    "segments": [],
+    "products": [],
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "comment": "احنا رقم واحد عربيا و قيمة تسويقية للاعبين ستصل داءمارقم واحد في المغرب العربي بدون غاز ولا بترول هه",
+    "sentiment": "neu",
+    "model_sentiment": "neu",
+    "confidence": 0.457,
+    "segments": [],
+    "products": [],
+    "needs_review": true,
+    "review_reasons": [
+      "low_confidence"
+    ]
+  }
+]
